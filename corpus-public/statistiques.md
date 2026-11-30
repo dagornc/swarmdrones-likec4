@@ -1,41 +1,41 @@
 # Corpus SwarmDrone — statistiques
 
-**7230 entrées** de veille scientifique sur les essaims de drones.
+**8132 entrées** de veille scientifique sur les essaims de drones.
 
-**Dernière mise à jour : 2026-11-23 08:31 UTC**
+**Dernière mise à jour : 2026-11-30 08:36 UTC**
 
 ## Niveau de confiance
 
-- `A-primary-candidate` : 4513
-- `B-artifact-documentation` : 2210
+- `A-primary-candidate` : 5199
+- `B-artifact-documentation` : 2425
 - `unverified` : 421
 - `D-discovery` : 48
 - `B-official` : 33
-- `suspicious` : 5
+- `suspicious` : 6
 
 ## Type de ressource
 
-- `document` : 5020
-- `hub-artifact` : 2210
+- `document` : 5707
+- `hub-artifact` : 2425
 
 ## Périmètre
 
-- `enabling` : 4492
-- `direct` : 2249
-- `transfer-candidate` : 391
+- `enabling` : 5149
+- `direct` : 2444
+- `transfer-candidate` : 441
 - `out-of-scope` : 98
 
 ## Identifiants
 
-- entrées avec DOI : 1498
-- entrées avec identifiant arXiv : 3555
-- entrées avec date de publication revendiquée : 4539
-- entrées avec description : 7056
+- entrées avec DOI : 1551
+- entrées avec identifiant arXiv : 4242
+- entrées avec date de publication revendiquée : 5226
+- entrées avec description : 7950
 
 ## Sources les plus fréquentes
 
-- `arxiv.org` : 3590
-- `huggingface.co` : 2210
+- `arxiv.org` : 4277
+- `huggingface.co` : 2425
 - `doi.org` : 891
 - `www.kongsberg.com` : 38
 - `www.mdpi.com` : 36
