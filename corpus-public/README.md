@@ -3,10 +3,10 @@
 Métadonnées bibliographiques d'un corpus de veille scientifique sur les
 **essaims de drones** et les systèmes autonomes multi-agents.
 
-**8132 entrées** — titres, sources, DOI, identifiants arXiv, niveau de
+**8862 entrées** — titres, sources, DOI, identifiants arXiv, niveau de
 confiance, périmètre, description courte et date de publication.
 
-**Dernière mise à jour : 2026-11-30 08:36 UTC**
+**Dernière mise à jour : 2026-12-07 08:31 UTC**
 
 > **Ce qui est publié ici** : uniquement des **faits bibliographiques publics**
 > (titre, URL source, DOI, arXiv, hôte, classification, description courte).
