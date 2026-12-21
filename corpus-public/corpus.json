@@ -46313,8 +46313,7 @@
    "models-datasets"
   ],
   "dois": [
-   "10.1038/s41597-026-07317-w",
-   "10.5281/zenodo.17522874"
+   "10.1038/s41597-026-07317-w"
   ],
   "arxiv": [],
   "dates": [],
@@ -46333,8 +46332,7 @@
    "models-datasets"
   ],
   "dois": [
-   "10.1038/s41597-026-07317-w",
-   "10.5281/zenodo.17522874"
+   "10.1038/s41597-026-07317-w"
   ],
   "arxiv": [],
   "dates": [],
@@ -46353,8 +46351,7 @@
    "models-datasets"
   ],
   "dois": [
-   "10.1038/s41597-026-07317-w",
-   "10.5281/zenodo.17522874"
+   "10.1038/s41597-026-07317-w"
   ],
   "arxiv": [],
   "dates": [],
@@ -46373,8 +46370,7 @@
    "models-datasets"
   ],
   "dois": [
-   "10.1038/s41597-026-07317-w",
-   "10.5281/zenodo.17522874"
+   "10.1038/s41597-026-07317-w"
   ],
   "arxiv": [],
   "dates": [],
@@ -46393,8 +46389,7 @@
    "models-datasets"
   ],
   "dois": [
-   "10.1038/s41597-026-07317-w",
-   "10.5281/zenodo.17522874"
+   "10.1038/s41597-026-07317-w"
   ],
   "arxiv": [],
   "dates": [],
@@ -46413,8 +46408,7 @@
    "models-datasets"
   ],
   "dois": [
-   "10.1038/s41597-026-07317-w",
-   "10.5281/zenodo.17522874"
+   "10.1038/s41597-026-07317-w"
   ],
   "arxiv": [],
   "dates": [],
@@ -46433,8 +46427,7 @@
    "models-datasets"
   ],
   "dois": [
-   "10.1038/s41597-026-07317-w",
-   "10.5281/zenodo.17522874"
+   "10.1038/s41597-026-07317-w"
   ],
   "arxiv": [],
   "dates": [],
@@ -46453,8 +46446,7 @@
    "models-datasets"
   ],
   "dois": [
-   "10.1038/s41597-026-07317-w",
-   "10.5281/zenodo.17522874"
+   "10.1038/s41597-026-07317-w"
   ],
   "arxiv": [],
   "dates": [],
@@ -125848,6 +125840,7 @@
   "scope": "enabling",
   "themes": [
    "digital-twin",
+   "software-architecture",
    "models-datasets"
   ],
   "dois": [],
@@ -163735,7 +163728,6 @@
   "trust": "B-artifact-documentation",
   "scope": "enabling",
   "themes": [
-   "digital-twin",
    "models-datasets"
   ],
   "dois": [],
@@ -193896,6 +193888,4884 @@
   "arxiv": [],
   "dates": [],
   "description": "Application Hugging Face de vyshnavibojanapalli",
+  "collection_failed": false
+ },
+ {
+  "n": 9600,
+  "title": "MRoPE- A Multi-Robot Safe Cooperative Strategy via Combined Predictive Safety Filters and Ellipse-Based Constraint Compression - DOI",
+  "source_url": "https://doi.org/10.1109/lra.2026.3761191",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms"
+  ],
+  "dois": [
+   "10.1109/lra.2026.3761191"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-07"
+  ],
+  "description": "Deploying drone swarms to track a dynamic target in cluttered environments presents severe computational and…",
+  "collection_failed": false
+ },
+ {
+  "n": 9601,
+  "title": "Learned Controllers for Agile Quadrotors in Pursuit-Evasion Games - DOI",
+  "source_url": "https://doi.org/10.1109/lra.2026.3761241",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "digital-twin"
+  ],
+  "dois": [
+   "10.1109/lra.2026.3761241"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-07"
+  ],
+  "description": "We study one-versus-one (1v1) quadrotor pursuit–evasion, where a pursuer and an evader are trained with…",
+  "collection_failed": false
+ },
+ {
+  "n": 9602,
+  "title": "An Explainable Multi-Modal Transformer Framework for UAV-Based Gait Recognition with AeroGaitFormer - DOI",
+  "source_url": "https://doi.org/10.21203/rs.3.rs-11890554/v1",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.21203/rs.3.rs-11890554/v1"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-07"
+  ],
+  "description": "Drone-based gait recognition is a promising yet challenging area of UAV-based non-contact biometrics, where differences…",
+  "collection_failed": false
+ },
+ {
+  "n": 9603,
+  "title": "A Lightweight and Resource-Efficient UAV Multi-Object Tracking Framework with Small-Object Detection and Motion Compensation - DOI",
+  "source_url": "https://doi.org/10.3390/app162312117",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.3390/app162312117"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-07"
+  ],
+  "description": "Multi-object tracking (MOT) in unmanned aerial vehicle (UAV) videos is challenging due to small objects…",
+  "collection_failed": false
+ },
+ {
+  "n": 9604,
+  "title": "Mathematical Model and Method for Optimizing Distributed Computing of an Unmanned Aerial Vehicle - DOI",
+  "source_url": "https://doi.org/10.34229/2707-451x.26.4.4",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms",
+   "software-architecture",
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.34229/2707-451x.26.4.4"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-07"
+  ],
+  "description": "Introduction. The use of unmanned aerial vehicles (UAVs) for navigation, monitoring, and environmental analysis is…",
+  "collection_failed": false
+ },
+ {
+  "n": 9605,
+  "title": "Lightweight Real-Time Object Tracking Architecture for UAV Video Streams Based on Dual-Stream Processing - DOI",
+  "source_url": "https://doi.org/10.5815/ijwmt.2026.06.02",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.5815/ijwmt.2026.06.02"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-08"
+  ],
+  "description": "Real-time object detection and tracking from uncrewed aerial vehicle (UAV) video streams require computationally efficient…",
+  "collection_failed": false
+ },
+ {
+  "n": 9606,
+  "title": "Urban Void Morphology as Thermal Infrastructure for Post-War Reconstruction- A Complementary Multi-Scale Outdoor and Indoor Thermal Assessment in Joba - DOI",
+  "source_url": "https://doi.org/10.3390/architecture6040239",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.3390/architecture6040239"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-09"
+  ],
+  "description": "Post-war reconstruction locks in spatial decisions that may shape thermal exposure for decades, yet the…",
+  "collection_failed": false
+ },
+ {
+  "n": 9607,
+  "title": "Multi-UAV formation cooperative obstacle avoidance and adaptive shape deformation control in complex environments based on BI-APF-RRT and affine trans - DOI",
+  "source_url": "https://doi.org/10.1080/00207179.2026.2730241",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms"
+  ],
+  "dois": [
+   "10.1080/00207179.2026.2730241"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-10"
+  ],
+  "description": null,
+  "collection_failed": false
+ },
+ {
+  "n": 9608,
+  "title": "From Structure to Growth- A Multi-Modal Survey of Canopy Sensing Technologies in the Post-Biomass, Post-NISAR Era - DOI",
+  "source_url": "https://doi.org/10.31223/x5882d",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.31223/x5882d"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-10"
+  ],
+  "description": "Unlike prior surveys organised by sensing modality, we organise canopy remote sensing around the observation…",
+  "collection_failed": false
+ },
+ {
+  "n": 9609,
+  "title": "Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning - DOI",
+  "source_url": "https://doi.org/10.48550/arxiv.2612.17761",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms",
+   "models-datasets",
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.48550/arxiv.2612.17761"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-10"
+  ],
+  "description": "Deploying heterogeneous multi-agent systems in dynamic, unknown environments poses significant coordination challenges, particularly when global…",
+  "collection_failed": false
+ },
+ {
+  "n": 9610,
+  "title": "AI AgroCraft Robotics- A Neuro-Enhanced Architecture for Autonomous Multi-Agent Smart Agriculture in 2040 - DOI",
+  "source_url": "https://doi.org/10.82537/eut-73_7",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.82537/eut-73_7"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-10"
+  ],
+  "description": "This paper presents AgroCraft 2040, an architecture for autonomous smart agriculture built around three ideas…",
+  "collection_failed": false
+ },
+ {
+  "n": 9611,
+  "title": "Efficient Coordination in Decentralized Multi-Agent Systems with Limited Communication - DOI",
+  "source_url": "https://doi.org/10.2991/978-94-6239-879-5_10",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms",
+   "models-datasets",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.2991/978-94-6239-879-5_10"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-11"
+  ],
+  "description": "Decentralized Multi-Agent Reinforcement Learning (MARL) is essential for real-world systems composed of multiple autonomous agents…",
+  "collection_failed": false
+ },
+ {
+  "n": 9612,
+  "title": "CivicWorkOS- capability-preserving adaptive task allocation among humans, AI agents, and robots in municipal services - DOI",
+  "source_url": "https://doi.org/10.3389/fnbot.2026.2033135",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms"
+  ],
+  "dois": [
+   "10.3389/fnbot.2026.2033135"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-11"
+  ],
+  "description": "Municipal services increasingly rely on humans, artificial intelligence (AI) agents, and robots for interdependent tasks…",
+  "collection_failed": false
+ },
+ {
+  "n": 9613,
+  "title": "Particle Swarm Optimisation for Sequential Motion Control of a Mobile Robot - DOI",
+  "source_url": "https://doi.org/10.3390/app162412298",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "software-architecture",
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.3390/app162412298"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-11"
+  ],
+  "description": "Obstacle avoidance remains an important challenge in autonomous mobile robot navigation. This study investigates the…",
+  "collection_failed": false
+ },
+ {
+  "n": 9614,
+  "title": "Cross-Shift Fatigue Carryover in Robotic Mobile Fulfillment Systems- A Multi-Agent Reinforcement Learning Approach to Robot Assignment - DOI",
+  "source_url": "https://doi.org/10.3390/app162412327",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms"
+  ],
+  "dois": [
+   "10.3390/app162412327"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-11"
+  ],
+  "description": "Assignment policies for human-aware order picking in robotic mobile fulfillment systems (RMFS) are optimized shift…",
+  "collection_failed": false
+ },
+ {
+  "n": 9615,
+  "title": "Sustainable Autonomous Robotics in Industry 4.0- A Hybrid Q-learning and SLAM Approach - DOI",
+  "source_url": "https://doi.org/10.3390/engproc2026168064",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.3390/engproc2026168064"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-11"
+  ],
+  "description": "Rationale: Reusable robotics/engineering component; drone integration and limitations must be demonstrated.",
+  "collection_failed": false
+ },
+ {
+  "n": 9616,
+  "title": "Design and Evaluation Framework for a Compact Autonomous Mobile Robot for Obstacle-Aware Material Transport - DOI",
+  "source_url": "https://doi.org/10.48175/ijarsct-41760",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.48175/ijarsct-41760"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-11"
+  ],
+  "description": "Autonomous mobile robots (AMRs) offer a flexible alternative to manual material handling and fixed-path conveyance…",
+  "collection_failed": false
+ },
+ {
+  "n": 9617,
+  "title": "Bio-Inspired Resilient Collective Decision-Making and Allocation in Robot Swarms Under Contagious Attacks - DOI",
+  "source_url": "https://doi.org/10.48550/arxiv.2612.19354",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.48550/arxiv.2612.19354"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-11"
+  ],
+  "description": "Collective decision-making and task allocation in robot swarms rely on local interactions that can also…",
+  "collection_failed": false
+ },
+ {
+  "n": 9618,
+  "title": "Intelligent welding robots for civil steel structures- technologies, challenges, and future trends - DOI",
+  "source_url": "https://doi.org/10.55092/sc20260026",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.55092/sc20260026"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-11"
+  ],
+  "description": "Civil steel structures are characterized by complex structural configurations, high levels of non-standardization, and small…",
+  "collection_failed": false
+ },
+ {
+  "n": 9619,
+  "title": "Resilience-oriented multilayer cybersecurity framework with AI SDN FHSS SATCOM interoperability for tactical DIL networks - DOI",
+  "source_url": "https://doi.org/10.1007/s10791-026-10857-9",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.1007/s10791-026-10857-9"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-12"
+  ],
+  "description": "Modern tactical operations increasingly depend on interconnected digital infrastructures that integrate command and control, intelligence…",
+  "collection_failed": false
+ },
+ {
+  "n": 9620,
+  "title": "A Hybrid GWO-PSO Algorithm for Optimizing UAV Swarm Performance in Wildfire Detection and Monitoring - DOI",
+  "source_url": "https://doi.org/10.31224/9050",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.31224/9050"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-12"
+  ],
+  "description": "In recent decades, wildfires have become increasingly frequent and severe. Unmanned aerial vehicle (UAV) technology…",
+  "collection_failed": false
+ },
+ {
+  "n": 9621,
+  "title": "AI-Powered Collision Avoidance System - DOI",
+  "source_url": "https://doi.org/10.3390/app162412349",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms"
+  ],
+  "dois": [
+   "10.3390/app162412349"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-12"
+  ],
+  "description": "One-arm robots are widely used in industry, mainly to enhance capabilities, increase process speed, and…",
+  "collection_failed": false
+ },
+ {
+  "n": 9622,
+  "title": "From Digital Documentation to an Update-Oriented Heritage Digital Twin- A Multi-Scale Framework for Rural Cultural Heritage in Ferruzzano - DOI",
+  "source_url": "https://doi.org/10.3390/heritage9120546",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "digital-twin"
+  ],
+  "dois": [
+   "10.3390/heritage9120546"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-12"
+  ],
+  "description": "Dispersed rural cultural heritage presents significant challenges for digital documentation, particularly when heterogeneous assets must…",
+  "collection_failed": false
+ },
+ {
+  "n": 9623,
+  "title": "Deep Learning-Based Multi-Drone Detection with Multi-Object Tracking for Swarm-Compatible Motion Assessment in Visible and Infrared Imaging - DOI",
+  "source_url": "https://doi.org/10.3390/electronics15245861",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.3390/electronics15245861"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-13"
+  ],
+  "description": "The growing deployment of unmanned aerial vehicles (UAVs) has increased the need for automated detection…",
+  "collection_failed": false
+ },
+ {
+  "n": 9624,
+  "title": "Intelligent Visual Inspection of Stay Cable Defects in Cable-Stayed Bridges- A Review from Deep Learning-Based Detection to Digital Perception - DOI",
+  "source_url": "https://doi.org/10.3390/s26247890",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "digital-twin",
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.3390/s26247890"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-13"
+  ],
+  "description": "Cable-stayed bridges rely on stay cables as their primary load-carrying components, and timely detection of…",
+  "collection_failed": false
+ },
+ {
+  "n": 9625,
+  "title": "Dual-Timescale Constrained Reinforcement Learning for Reliable Multi-UAV Communications - DOI",
+  "source_url": "https://doi.org/10.48550/arxiv.2612.20422",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.48550/arxiv.2612.20422"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-13"
+  ],
+  "description": "Shared-spectrum unmanned aerial vehicle (UAV) swarms must sustain payload uplinks while delivering safety broadcasts to…",
+  "collection_failed": false
+ },
+ {
+  "n": 9626,
+  "title": "UNDER-CANOPY DRONE PHOTOGRAMMETRY AS AN ISR COMPONENT WITHIN A C4ISR–UAV–LiDAR ARCHITECTURE- IMPLICATIONS FOR COUNTERINSURGENCY OPERATIONS IN PAPUA'S - DOI",
+  "source_url": "https://doi.org/10.63754/jcn.v4i4.269",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.63754/jcn.v4i4.269"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-13"
+  ],
+  "description": "Asymmetric counterinsurgency operations in Papua take place across vast tropical rainforest terrain covered by dense…",
+  "collection_failed": false
+ },
+ {
+  "n": 9627,
+  "title": "An interpretable multimodal perception and interaction method for emotion-adaptive embodied agents - DOI",
+  "source_url": "https://doi.org/10.1007/s10791-026-10885-5",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.1007/s10791-026-10885-5"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "With the rapid advancement of embodied intelligence and human-robot collaboration, digital communication systems are increasingly…",
+  "collection_failed": false
+ },
+ {
+  "n": 9628,
+  "title": "A Method for Improving the Route Framework and Autonomous Navigation for an Independent Portable Robot Using SLAM G-Mapping Applications - DOI",
+  "source_url": "https://doi.org/10.1201/9781003641179-12",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.1201/9781003641179-12"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": null,
+  "collection_failed": false
+ },
+ {
+  "n": 9629,
+  "title": "Forecasting Ground Speed as Well as Power for Short-Horizon Energy–Distance Prediction in Multirotor UAVs - DOI",
+  "source_url": "https://doi.org/10.21203/rs.3.rs-12050875/v1",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.21203/rs.3.rs-12050875/v1"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "Mission planning for battery-powered multirotor unmanned aerial vehicles (UAVs) converts forecast power into distance, usually…",
+  "collection_failed": false
+ },
+ {
+  "n": 9630,
+  "title": "Risk-Sensitive Ergonomic Task Allocation and Scheduling for Human–Robot Collaborative Assembly under Execution-Time Uncertainty - DOI",
+  "source_url": "https://doi.org/10.21608/huje.2026.552362.1051",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms",
+   "models-datasets"
+  ],
+  "dois": [
+   "10.21608/huje.2026.552362.1051"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "In human–robot collaborative assembly the allocation of tasks to a worker a robot or both…",
+  "collection_failed": false
+ },
+ {
+  "n": 9631,
+  "title": "Deep learning-based physical-layer channel estimation for UAV-assisted 5G IoT communication systems - DOI",
+  "source_url": "https://doi.org/10.3389/fphy.2026.2003790",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.3389/fphy.2026.2003790"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "Unmanned aerial vehicles (UAVs) are increasingly used as aerial relays that connect dense Internet-of-Things (IoT)…",
+  "collection_failed": false
+ },
+ {
+  "n": 9632,
+  "title": "Vision-led wildfire detection with swarms of uncrewed aerial vehicles - DOI",
+  "source_url": "https://doi.org/10.3389/frobt.2026.1883394",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.3389/frobt.2026.1883394"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "This work presents a framework wildfires have widespread effect across ecosystems and human communities, leading…",
+  "collection_failed": false
+ },
+ {
+  "n": 9633,
+  "title": "A Flight Condition-Aware Transformer Network for Inertial Measurement Unit Fault Diagnosis in Unmanned Aerial Vehicles - DOI",
+  "source_url": "https://doi.org/10.3390/aerospace13121180",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.3390/aerospace13121180"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "In complex flight conditions, the coupling between the normal motion response of an unmanned aerial…",
+  "collection_failed": false
+ },
+ {
+  "n": 9634,
+  "title": "Dynamic SSM Parameter Adjustment Strategy for Complex Scenarios - DOI",
+  "source_url": "https://doi.org/10.3390/app162412401",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "software-architecture"
+  ],
+  "dois": [
+   "10.3390/app162412401"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "Speed and separation monitoring (SSM) adjusts robot motion in response to human–robot proximity. This study…",
+  "collection_failed": false
+ },
+ {
+  "n": 9635,
+  "title": "PAGMap- Aerial–Ground Collaborative TSDF Mapping by Matching Triplets of Persistent Geometric Primitives - DOI",
+  "source_url": "https://doi.org/10.3390/drones10120927",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.3390/drones10120927"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "Near-ground surfaces may be insufficiently observed when unmanned aerial vehicles (UAVs) reconstruct unknown environments. Unmanned…",
+  "collection_failed": false
+ },
+ {
+  "n": 9636,
+  "title": "Multi-UAV Pursuit–Evasion Games- Flow-Parameterized IIFDS-MADDPG for Survivability-Aware Interception in Dynamic Obstacle-Rich 3D Environments - DOI",
+  "source_url": "https://doi.org/10.3390/drones10120928",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms"
+  ],
+  "dois": [
+   "10.3390/drones10120928"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "Intercepting intruding UAVs in obstacle-rich three-dimensional airspace is a partially observable competitive task in which…",
+  "collection_failed": false
+ },
+ {
+  "n": 9637,
+  "title": "Air–Ground Multi-Robot Collaboration- Recent Advances in Collaborative SLAM, Localization, Task Allocation and Routing - DOI",
+  "source_url": "https://doi.org/10.3390/electronics15245883",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms",
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.3390/electronics15245883"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "Multi-robot teams that combine unmanned aerial and ground vehicles pair the wide-area perception and mobility…",
+  "collection_failed": false
+ },
+ {
+  "n": 9638,
+  "title": "HCC-YOLO- A UAV-Based Concrete Crack Detection Method for Structural Inspection and Maintenance - DOI",
+  "source_url": "https://doi.org/10.3390/ma19245335",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.3390/ma19245335"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": null,
+  "collection_failed": false
+ },
+ {
+  "n": 9639,
+  "title": "A Hybrid Fault-Tolerant Control Architecture for UAV Systems Based on H∞ Dynamic Nominal Control and Model-Reference Adaptive Augmentation - DOI",
+  "source_url": "https://doi.org/10.3390/pr14244083",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.3390/pr14244083"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "Unmanned aerial vehicles that lose part of a lifting surface while also suffering degraded control-surface…",
+  "collection_failed": false
+ },
+ {
+  "n": 9640,
+  "title": "Path Planning Robot Using Artificial Intelligence - DOI",
+  "source_url": "https://doi.org/10.48175/ijarsct-41851",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.48175/ijarsct-41851"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "A robot that moves on its own needs a route worth following and a way…",
+  "collection_failed": false
+ },
+ {
+  "n": 9641,
+  "title": "Swarm Robotics through Distributed Swarm Cognition - DOI",
+  "source_url": "https://doi.org/10.48550/arxiv.2612.21433",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.48550/arxiv.2612.21433"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": "Robot swarms increasingly combine distributed perception, decision making, and learning, yet how these capabilities interact…",
+  "collection_failed": false
+ },
+ {
+  "n": 9642,
+  "title": "SemBridge- Shared Semantic Mapping for Navigation across Heterogeneous Robots - DOI",
+  "source_url": "https://doi.org/10.48550/arxiv.2612.22314",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.48550/arxiv.2612.22314"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-14"
+  ],
+  "description": null,
+  "collection_failed": false
+ },
+ {
+  "n": 9643,
+  "title": "Robot Reveals Flying Fish Transition at Water‐Air Interface - DOI",
+  "source_url": "https://doi.org/10.1002/adrr.70209",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.1002/adrr.70209"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": "Flying fish are the only marine vertebrates capable of sustained aquatic and aerial locomotion. Their…",
+  "collection_failed": false
+ },
+ {
+  "n": 9644,
+  "title": "Modeling and analysis of sensing assisted UAV networks for urban vehicular communications - DOI",
+  "source_url": "https://doi.org/10.1016/j.vehcom.2026.101106",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.1016/j.vehcom.2026.101106"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": null,
+  "collection_failed": false
+ },
+ {
+  "n": 9645,
+  "title": "Improved AEKF based UWB-IMU fusion pose perception method for tunnel roadheader - DOI",
+  "source_url": "https://doi.org/10.1088/2631-8695/aecf18",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.1088/2631-8695/aecf18"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": "Intelligent and unmanned tunneling is a key research direction in the coal industry. As the…",
+  "collection_failed": false
+ },
+ {
+  "n": 9646,
+  "title": "Privacy-Preserving SLAM Algorithms for Mobile Robots Operating in Sensitive Indoor Environments - DOI",
+  "source_url": "https://doi.org/10.13052/jcsm2245-1439.15612",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.13052/jcsm2245-1439.15612"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": "Mobile robots increasingly operate in hospitals, offices, laboratories, homes, warehouses, and other indoor environments in…",
+  "collection_failed": false
+ },
+ {
+  "n": 9647,
+  "title": "Simulation Study of Microphone Array Geometry for Drone-Mounted Acoustic Slam - DOI",
+  "source_url": "https://doi.org/10.23939/acps2026.02.245",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.23939/acps2026.02.245"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": "This simulation study investigates how the number and spatial arrangement of microphones affect the accuracy…",
+  "collection_failed": false
+ },
+ {
+  "n": 9648,
+  "title": "A Separated Construction and Constrained Optimization Algorithm for Rescue Task-Chain Scheduling with Heterogeneous Platforms and Temporal Constraints - DOI",
+  "source_url": "https://doi.org/10.3390/a19121115",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms"
+  ],
+  "dois": [
+   "10.3390/a19121115"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": "In disaster rescue operations, linking reconnaissance discovery, rescue execution, and effect assessment into temporal task…",
+  "collection_failed": false
+ },
+ {
+  "n": 9649,
+  "title": "Seed-Core Annotation and Multi-Strategy Optimized YOLO12n for Maize Seedling Localization in Multi-Altitude UAV Imagery - DOI",
+  "source_url": "https://doi.org/10.3390/agriculture16242766",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.3390/agriculture16242766"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": "This study addresses where the box that represents a maize seedling should be centred in…",
+  "collection_failed": false
+ },
+ {
+  "n": 9650,
+  "title": "Building Construction Schedule-Driven Multi-UAV Inspection Task Allocation and Partial Rescheduling for Downstream Waiting Minimization - DOI",
+  "source_url": "https://doi.org/10.3390/buildings16245020",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms"
+  ],
+  "dois": [
+   "10.3390/buildings16245020"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": "Inspection hold points can delay successor work in building construction until clearance is issued. We…",
+  "collection_failed": false
+ },
+ {
+  "n": 9651,
+  "title": "Hierarchical Runtime Anomaly Diagnosis from Real UAV Telemetry with Commit-Level Architecture-Aware Software Inspection Evidence - DOI",
+  "source_url": "https://doi.org/10.3390/drones10120929",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "software-architecture",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.3390/drones10120929"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": "Telemetry anomaly alarms provide limited guidance for fault diagnosis and software inspection in unmanned aerial…",
+  "collection_failed": false
+ },
+ {
+  "n": 9652,
+  "title": "Design and Energy Management of a Solar Powered UAV as an Energy Aware Aerial IoT Node- An Integrated Structural, Power, and Edge Computing Approach - DOI",
+  "source_url": "https://doi.org/10.3390/drones10120933",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "software-architecture",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.3390/drones10120933"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": "The limited flight endurance of battery powered unmanned aerial vehicles (UAVs) remains a fundamental constraint…",
+  "collection_failed": false
+ },
+ {
+  "n": 9653,
+  "title": "Satellite SAR Imagery, GIS and Spatial Data Infrastructures for Decision Support in Maritime and Aeronautical Search and Rescue- A Systematic Literatu - DOI",
+  "source_url": "https://doi.org/10.3390/encyclopedia6120293",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.3390/encyclopedia6120293"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": "This systematic review examines how satellite synthetic aperture radar (SAR), Geographic Information Systems (GIS), Spatial…",
+  "collection_failed": false
+ },
+ {
+  "n": 9654,
+  "title": "CROSS 2- Multi-Session Mapping with Change-Robust Relocalization - DOI",
+  "source_url": "https://doi.org/10.48550/arxiv.2612.23926",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.48550/arxiv.2612.23926"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": null,
+  "collection_failed": false
+ },
+ {
+  "n": 9655,
+  "title": "RSSS- Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation - DOI",
+  "source_url": "https://doi.org/10.48550/arxiv.2612.24555",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms",
+   "digital-twin",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.48550/arxiv.2612.24555"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": "Navigating cluttered, changing workspaces requires robot teams to preserve formation while allowing each member to…",
+  "collection_failed": false
+ },
+ {
+  "n": 9656,
+  "title": "A Report on Workshop- High-end Radar Technology-2025 (HERTZ-25) and Advanced Research Activities at DIAT, Pune, India - DOI",
+  "source_url": "https://doi.org/10.5281/zenodo.25230055",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.5281/zenodo.25230055",
+   "10.5281/zenodo.25230056"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": null,
+  "collection_failed": false
+ },
+ {
+  "n": 9657,
+  "title": "Preservation–Recovery Decoupling for Small-Object Detection in UAV Aerial Imagery - DOI",
+  "source_url": "https://doi.org/10.5281/zenodo.25243969",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.5281/zenodo.25243969"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": null,
+  "collection_failed": false
+ },
+ {
+  "n": 9658,
+  "title": "Comparative Analysis of SecuDroneComm and Contemporary Secure UAV Communication Arhitectures - DOI",
+  "source_url": "https://doi.org/10.53477/2284-9378-26-43",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "software-architecture",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.53477/2284-9378-26-43"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-15"
+  ],
+  "description": "The increasing deployment of Unmanned Aerial Vehicles (UAVs) in civilian and defence operations has intensified…",
+  "collection_failed": false
+ },
+ {
+  "n": 9659,
+  "title": "Role-Aware Ego-Centric Spatial Graph Attention Networks for Heterogeneous Multi-agent Quadrotor Navigation in Partially Observable 3D Environments - DOI",
+  "source_url": "https://doi.org/10.1007/s40313-026-01341-2",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.1007/s40313-026-01341-2"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "This paper introduces a framework for navigating autonomous quadrotors in partially observable 3D environments. It…",
+  "collection_failed": false
+ },
+ {
+  "n": 9660,
+  "title": "Potential of repeat mobile LiDAR acquisitions to quantify subglacial ice volume changes - DOI",
+  "source_url": "https://doi.org/10.1017/jog.2026.10242",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.1017/jog.2026.10242"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "Glacier mass balance measurements traditionally focus on surface accumulation and ablation, generally neglecting englacial and…",
+  "collection_failed": false
+ },
+ {
+  "n": 9661,
+  "title": "Digital-twin-based improved soft actor-critic for dynamic path planning of a composite robotic platform - DOI",
+  "source_url": "https://doi.org/10.1108/ir-07-2026-0353",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin"
+  ],
+  "dois": [
+   "10.1108/ir-07-2026-0353"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "Purpose To address the issues of insufficient policy generalization, low training sample utilization and the…",
+  "collection_failed": false
+ },
+ {
+  "n": 9662,
+  "title": "3D-multi-UAV trajectory and power optimization for caching wireless network with Lyapunov Approach - DOI",
+  "source_url": "https://doi.org/10.24425/bpasts.2027.18152",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.24425/bpasts.2027.18152"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "In this paper, a novel trajectory and power optimization is proposed for multiple unmanned aerial…",
+  "collection_failed": false
+ },
+ {
+  "n": 9663,
+  "title": "Supernumerary Robotic Limbs- A Review of Design, Control, Embodiment, Evaluation, and Application - DOI",
+  "source_url": "https://doi.org/10.3390/app162412490",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms",
+   "models-datasets"
+  ],
+  "dois": [
+   "10.3390/app162412490"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "Supernumerary Robotic Limbs (SRLs) are kinematically independent robotic appendages—predominantly body-worn, and recently extended to sensorimotor-coupled…",
+  "collection_failed": false
+ },
+ {
+  "n": 9664,
+  "title": "ICF-Net- Iterative Cross-Modal Fusion for Multi-Scale UAV Detection - DOI",
+  "source_url": "https://doi.org/10.3390/drones10120934",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.3390/drones10120934"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "To address inadequate cross-modal fusion, poor small-object detection, and ineffective multi-scale feature fusion in the…",
+  "collection_failed": false
+ },
+ {
+  "n": 9665,
+  "title": "Collision Avoidance for Maritime Autonomous Surface Ships- A Critical Review from Risk Assessment to COLREGs-Compliant Decision-Making and Validation - DOI",
+  "source_url": "https://doi.org/10.3390/jmse14242451",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms",
+   "models-datasets"
+  ],
+  "dois": [
+   "10.3390/jmse14242451"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "Collision avoidance is a prerequisite for the safe operation of maritime autonomous surface ships (MASSs)…",
+  "collection_failed": false
+ },
+ {
+  "n": 9666,
+  "title": "A Dual-Path Multi-Feature Network for Efficient Small Object Detection in UAV Aerial Imagery - DOI",
+  "source_url": "https://doi.org/10.3390/s26247944",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.3390/s26247944"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "Detecting small objects in unmanned aerial vehicle (UAV) imagery is essential for aerial monitoring, but…",
+  "collection_failed": false
+ },
+ {
+  "n": 9667,
+  "title": "Agent-Negotiated Conflict Resolution with Safety Fallback for Multi-UAV Operations in Urban Low-Altitude Airspace - DOI",
+  "source_url": "https://doi.org/10.3390/s26247978",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.3390/s26247978"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "With the rapid growth of the low-altitude economy, the number of unmanned aerial vehicles (UAVs)…",
+  "collection_failed": false
+ },
+ {
+  "n": 9668,
+  "title": "Coop3rSLAM- Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors - DOI",
+  "source_url": "https://doi.org/10.48550/arxiv.2612.25705",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms",
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.48550/arxiv.2612.25705"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "Cooperative simultaneous localization and mapping (C-SLAM) underpins emerging multi-agent applications such as collaborative AR/VR and…",
+  "collection_failed": false
+ },
+ {
+  "n": 9669,
+  "title": "From Theory to Flight- Learning-Based Deep and Decentralized Multi-UAS Coverage - DOI",
+  "source_url": "https://doi.org/10.48550/arxiv.2612.26116",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.48550/arxiv.2612.26116"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "This paper presents an experimental evaluation of a learning-based, deep and decentralized framework for multi-UAS…",
+  "collection_failed": false
+ },
+ {
+  "n": 9670,
+  "title": "Peak AoI-Aware Resource Allocation for Non-Uniform Multi-UAV Cooperative Computing Networks - DOI",
+  "source_url": "https://doi.org/10.48550/arxiv.2612.26360",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.48550/arxiv.2612.26360"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "Low-altitude air-ground integrated networks are emerging as a promising paradigm for time-sensitive communication and computation…",
+  "collection_failed": false
+ },
+ {
+  "n": 9671,
+  "title": "Security and Resilience of Embedded Artificial Intelligence in Autonomous Systems- A Cross-Layer Review of Threats, Defenses and Evaluation Challenges - DOI",
+  "source_url": "https://doi.org/10.70470/shifra/2026/012",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms",
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.70470/shifra/2026/012"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-16"
+  ],
+  "description": "Embedded AI for perception, localization, planning and control in self-driving cars, UAVs and mobile robots…",
+  "collection_failed": false
+ },
+ {
+  "n": 9672,
+  "title": "An Evidence-Centric Integration Architecture for UAV-Assisted Operations and Maintenance in Urban Rail Transit - DOI",
+  "source_url": "https://doi.org/10.1007/s40864-026-00292-w",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.1007/s40864-026-00292-w"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-17"
+  ],
+  "description": "Operations and maintenance (O&M) in urban rail transit (URT) require field observations that are timely…",
+  "collection_failed": false
+ },
+ {
+  "n": 9673,
+  "title": "Opportunities for Collaborative Underwater Robots in Critical Marine Environments in Australia - DOI",
+  "source_url": "https://doi.org/10.1145/3860536",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.1145/3860536"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-17"
+  ],
+  "description": "Coastal and marine ecosystems such salt marshes, coral reefs, seagrass meadows, mangroves, and kelp forests…",
+  "collection_failed": false
+ },
+ {
+  "n": 9674,
+  "title": "GPU-Accelerated Simulation and Automated Critical-Point Detection for Leader–Follower Swarms- Informed-Agent Thresholds and Communication Topology Cal - DOI",
+  "source_url": "https://doi.org/10.3390/app162412509",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms",
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.3390/app162412509"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-17"
+  ],
+  "description": "Drone and robot swarms often rely on a few informed members to keep them aligned…",
+  "collection_failed": false
+ },
+ {
+  "n": 9675,
+  "title": "Physics-Inspired Feature Engineering for UAV Power Estimation and Short-Horizon Forecasting- A Flight-Wise Evaluation - DOI",
+  "source_url": "https://doi.org/10.3390/en19246182",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.3390/en19246182"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-17"
+  ],
+  "description": "The accurate prediction of power demand is essential for energy-aware mission planning in multirotor unmanned…",
+  "collection_failed": false
+ },
+ {
+  "n": 9676,
+  "title": "MA-BPTT- Scaling Multi-Agent Reinforcement Learning with Differentiable World Models - DOI",
+  "source_url": "https://doi.org/10.48550/arxiv.2612.29267",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms",
+   "models-datasets"
+  ],
+  "dois": [
+   "10.48550/arxiv.2612.29267"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-17"
+  ],
+  "description": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from…",
+  "collection_failed": false
+ },
+ {
+  "n": 9677,
+  "title": "A knowledge aggregation framework for multi-agent autonomous systems in 6G edge networks - DOI",
+  "source_url": "https://doi.org/10.5525/gla.thesis.86438",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.5525/gla.thesis.86438"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-17"
+  ],
+  "description": "Autonomous systems are increasingly deployed in distributed, heterogeneous, and dynamic environments, where the ability to…",
+  "collection_failed": false
+ },
+ {
+  "n": 9678,
+  "title": "Agent-Based Modelling for System of Systems Using Observe-Orient-Decide-Act Loops as Agent Architecture in a Wildfire Case Study - DOI",
+  "source_url": "https://doi.org/10.1007/s42496-026-00338-z",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.1007/s42496-026-00338-z"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-18"
+  ],
+  "description": "Agent-Based Modelling and Simulation (ABMS) is widely used in System-of- Systems (SoS) studies to represent…",
+  "collection_failed": false
+ },
+ {
+  "n": 9679,
+  "title": "High-precision multi-source DOA estimation for UAV swarms based on cooperative state calibration - DOI",
+  "source_url": "https://doi.org/10.1016/j.dsp.2026.106701",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.1016/j.dsp.2026.106701"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-18"
+  ],
+  "description": "In cooperative multi-source Direction of Arrival (DOA) estimation for Unmanned Aerial Vehicle (UAV) swarms, pose…",
+  "collection_failed": false
+ },
+ {
+  "n": 9680,
+  "title": "A multi-platform, multi-modal dataset for multi-task forest inventory in southern China - DOI",
+  "source_url": "https://doi.org/10.1038/s41597-026-09121-y",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.1038/s41597-026-09121-y"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-18"
+  ],
+  "description": "Forest monitoring increasingly relies on multi-modal remote sensing, yet benchmark datasets for tree age, species…",
+  "collection_failed": false
+ },
+ {
+  "n": 9681,
+  "title": "ISSf-HOCBF based safe formation control for multi-UAV systems with application to cooperative transport - DOI",
+  "source_url": "https://doi.org/10.1080/18824889.2026.2773250",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms"
+  ],
+  "dois": [
+   "10.1080/18824889.2026.2773250"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-18"
+  ],
+  "description": null,
+  "collection_failed": false
+ },
+ {
+  "n": 9682,
+  "title": "An eco-economic multi-objective route planning and intelligent scheduling method for low-altitude UAV logistics - DOI",
+  "source_url": "https://doi.org/10.1117/12.3139557",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms"
+  ],
+  "dois": [
+   "10.1117/12.3139557"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-18"
+  ],
+  "description": "Path selection and task allocation in low-altitude drone logistics are jointly constrained by payload, battery…",
+  "collection_failed": false
+ },
+ {
+  "n": 9683,
+  "title": "Adaptive Information Freshness and Trust-Calibrated Sensor Fusion for Resilient Multi-Agent UAV Tracking in Heterogeneous Environments - DOI",
+  "source_url": "https://doi.org/10.14293/pr2199.005041.v1",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.14293/pr2199.005041.v1"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-18"
+  ],
+  "description": "Teams of unmanned aerial vehicles (UAVs) can track moving targets over wide areas, but the…",
+  "collection_failed": false
+ },
+ {
+  "n": 9684,
+  "title": "Server Cyber-Physical System Untuk Teknologi Swarm USV - DOI",
+  "source_url": "https://doi.org/10.25124/jaess.v4i2.12136",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "software-architecture"
+  ],
+  "dois": [
+   "10.25124/jaess.v4i2.12136"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-18"
+  ],
+  "description": "Perkembangan teknologi Unmanned Surface Vehicle (USV) kini mengarah pada penerapan konsep Swarm yang memungkinkan kolaborasi…",
+  "collection_failed": false
+ },
+ {
+  "n": 9685,
+  "title": "Channel-Factorized HATRPO for Terminal-Arrival Coordination of UAV Swarms Under Tangential-Acceleration Constraints - DOI",
+  "source_url": "https://doi.org/10.3390/drones10120941",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.3390/drones10120941"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-18"
+  ],
+  "description": "This study develops a channel-factorized heterogeneous-agent trust region policy optimization (HATRPO) method for three-dimensional terminal-arrival…",
+  "collection_failed": false
+ },
+ {
+  "n": 9686,
+  "title": "Fixed-Wing UAV Task Allocation and Base-Return Trajectory Planning via K–β Energy Reformulation - DOI",
+  "source_url": "https://doi.org/10.3390/drones10120942",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms"
+  ],
+  "dois": [
+   "10.3390/drones10120942"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-18"
+  ],
+  "description": "Fixed-wing aircraft assigned to a common base must retain enough energy to complete their visits…",
+  "collection_failed": false
+ },
+ {
+  "n": 9687,
+  "title": "Spectrum Sharing for UAV Swarm Relay Communication Based on Attention-Enhanced Multi-Agent Deep Reinforcement Learning - DOI",
+  "source_url": "https://doi.org/10.3390/drones10120945",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.3390/drones10120945"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-18"
+  ],
+  "description": "UAV swarm-assisted relay communication faces critical challenges in joint resource allocation and deployment optimization, including…",
+  "collection_failed": false
+ },
+ {
+  "n": 9688,
+  "title": "A Heterogeneous Dual-Core Embedded USV with Edge AI Vision and Cat.1 IoT for Inland Water Quality Monitoring - DOI",
+  "source_url": "https://doi.org/10.3390/electronics15245955",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.3390/electronics15245955"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-18"
+  ],
+  "description": null,
+  "collection_failed": false
+ },
+ {
+  "n": 9689,
+  "title": "Symmetry-Aware Independent Proximal Policy Optimization for Dynamic Task Allocation and Traffic Coordination of Autonomous Mobile Robots in Smart Ware - DOI",
+  "source_url": "https://doi.org/10.3390/sym18122143",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "algorithms"
+  ],
+  "dois": [
+   "10.3390/sym18122143"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-18"
+  ],
+  "description": "Dynamic task allocation in multi-robot warehouses couples continuously arriving requests, shared-road occupancy, and delayed robot…",
+  "collection_failed": false
+ },
+ {
+  "n": 9690,
+  "title": "Method for selecting UAV localization technology based on multi-criteria analysis of operating conditions - DOI",
+  "source_url": "https://doi.org/10.15222/tkea2026.2.13",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.15222/tkea2026.2.13"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-19"
+  ],
+  "description": "Unmanned aerial vehicles (UAVs) require reliable localization under dynamically changing operating conditions, whereas conventional selection…",
+  "collection_failed": false
+ },
+ {
+  "n": 9691,
+  "title": "Stereo Object Detection-Based Visual SLAM Using Event Cameras - DOI",
+  "source_url": "https://doi.org/10.20965/jrm.2026.p1605",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.20965/jrm.2026.p1605"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-20"
+  ],
+  "description": "Event cameras can clearly capture spatial edges in high dynamic range or fast motion scenarios…",
+  "collection_failed": false
+ },
+ {
+  "n": 9692,
+  "title": "A Hybrid SLAM–Deep Reinforcement Learning Framework for Safe and Efficient Indoor Navigation of Hospital Delivery Robots - DOI",
+  "source_url": "https://doi.org/10.21203/rs.3.rs-11576308/v1",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "enabling",
+  "themes": [
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.21203/rs.3.rs-11576308/v1"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-20"
+  ],
+  "description": "The increasing demand of automation in the healthcare sector has accelerated the process of implementing…",
+  "collection_failed": false
+ },
+ {
+  "n": 9693,
+  "title": "A Lightweight YOLO-Based Perception Pipeline for Map-Referenced Target Detection and Closed-Loop Approach on an Autonomous Ground Robot - DOI",
+  "source_url": "https://doi.org/10.3390/machines14121517",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "software-architecture",
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.3390/machines14121517"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-20"
+  ],
+  "description": "This paper presents a perception-to-action pipeline for a wheeled Unmanned Ground Vehicle equipped with a…",
+  "collection_failed": false
+ },
+ {
+  "n": 9694,
+  "title": "Scan-To-Twin for Geometric-Semantic Models for Digital Twins of Roads - DOI",
+  "source_url": "https://doi.org/10.66408/fr.2026.27007",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "digital-twin"
+  ],
+  "dois": [
+   "10.66408/fr.2026.27007"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-20"
+  ],
+  "description": "Digital Twins (DTs) are emerging as a possible solution for more efficient road infrastructure management…",
+  "collection_failed": false
+ },
+ {
+  "n": 9695,
+  "title": "A simulation framework for health-driven open swarm coordination with cognitive fusion in Vicinagearth Space - DOI",
+  "source_url": "https://doi.org/10.1007/s44336-026-00053-0",
+  "host": "doi.org",
+  "type": "document",
+  "trust": "A-primary-candidate",
+  "scope": "direct",
+  "themes": [
+   "algorithms",
+   "models-datasets",
+   "networking-hardware"
+  ],
+  "dois": [
+   "10.1007/s44336-026-00053-0"
+  ],
+  "arxiv": [],
+  "dates": [
+   "2026-12-21"
+  ],
+  "description": "In Vicinagearth Space scenarios, unmanned swarms face the coupled challenges of agent health degradation, dynamic…",
+  "collection_failed": false
+ },
+ {
+  "n": 9696,
+  "title": "Hugging Face datasets Adyansh-gen3-gearbox-nut-isaaclab-v6",
+  "source_url": "https://huggingface.co/datasets/Adyansh/gen3-gearbox-nut-isaaclab-v6",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "software-architecture",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "This is Adyansh/gen3-gearbox-nut-isaaclab (756 episodes) plus 131 episodes recorded later, whose",
+  "collection_failed": false
+ },
+ {
+  "n": 9697,
+  "title": "Hugging Face datasets AkshayUmesh-drone_annotations",
+  "source_url": "https://huggingface.co/datasets/AkshayUmesh/drone_annotations",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de AkshayUmesh",
+  "collection_failed": false
+ },
+ {
+  "n": 9698,
+  "title": "Hugging Face datasets DANGTUANANH-UAV-OBB",
+  "source_url": "https://huggingface.co/datasets/DANGTUANANH/UAV-OBB",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de DANGTUANANH",
+  "collection_failed": false
+ },
+ {
+  "n": 9699,
+  "title": "Hugging Face datasets DARA096-drone-detection-dataset",
+  "source_url": "https://huggingface.co/datasets/DARA096/drone-detection-dataset",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "This dataset combines open-source datasets that permit commercial use with personal recordings captured using an…",
+  "collection_failed": false
+ },
+ {
+  "n": 9700,
+  "title": "Hugging Face datasets DexJoCo-DexJoCo2-LeRobot",
+  "source_url": "https://huggingface.co/datasets/DexJoCo/DexJoCo2-LeRobot",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "The example below uses the local task directory created above and LeRobot 0.7.1.",
+  "collection_failed": false
+ },
+ {
+  "n": 9701,
+  "title": "Hugging Face datasets Erfan-Afshar-isaac-sim-assets",
+  "source_url": "https://huggingface.co/datasets/Erfan-Afshar/isaac-sim-assets",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Extract either ZIP and open assets/<category>/<object>/asset.usd in Isaac Sim. Keep the files in each asset…",
+  "collection_failed": false
+ },
+ {
+  "n": 9702,
+  "title": "Hugging Face datasets IanHHH698-pick_teapot_v1_combined_mask_umi_to_lerobot",
+  "source_url": "https://huggingface.co/datasets/IanHHH698/pick_teapot_v1_combined_mask_umi_to_lerobot",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de IanHHH698 (fastumi, umi, handheld)",
+  "collection_failed": false
+ },
+ {
+  "n": 9703,
+  "title": "Hugging Face datasets IanHHH698-pick_teapot_v1_combined_mask_umi_to_lerobot_tag",
+  "source_url": "https://huggingface.co/datasets/IanHHH698/pick_teapot_v1_combined_mask_umi_to_lerobot_tag",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de IanHHH698 (fastumi, umi, handheld)",
+  "collection_failed": false
+ },
+ {
+  "n": 9704,
+  "title": "Hugging Face datasets IanHHH698-pick_teapot_v1_combined_umi_to_lerobot",
+  "source_url": "https://huggingface.co/datasets/IanHHH698/pick_teapot_v1_combined_umi_to_lerobot",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de IanHHH698 (fastumi, umi, handheld)",
+  "collection_failed": false
+ },
+ {
+  "n": 9705,
+  "title": "Hugging Face datasets Ibrahim125-multi_agent_reinforcement_learning_for_cooperative_navigation_and_optimisation",
+  "source_url": "https://huggingface.co/datasets/Ibrahim125/multi_agent_reinforcement_learning_for_cooperative_navigation_and_optimisation",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "transfer-candidate",
+  "themes": [
+   "algorithms",
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de Ibrahim125",
+  "collection_failed": false
+ },
+ {
+  "n": 9706,
+  "title": "Hugging Face datasets InriaXagriscienceFM-high_resolution_uav_for_agricul_detection",
+  "source_url": "https://huggingface.co/datasets/InriaXagriscienceFM/high_resolution_uav_for_agricul_detection",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.17632/r4w3b2mfnw.2"
+  ],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de InriaXagriscienceFM (object-detection, agml, agriculture)",
+  "collection_failed": false
+ },
+ {
+  "n": 9707,
+  "title": "Hugging Face datasets InriaXagriscienceFM-soybean_weed_uav_brazil_classification",
+  "source_url": "https://huggingface.co/datasets/InriaXagriscienceFM/soybean_weed_uav_brazil_classification",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.17632/3fmjm7ncc6.2"
+  ],
+  "arxiv": [],
+  "dates": [],
+  "description": "RGB images of Soybean captured from a drone, labelled with one class per image.",
+  "collection_failed": false
+ },
+ {
+  "n": 9708,
+  "title": "Hugging Face datasets MendelBeans-lerobot_dataset_so101_multitask_8_trim1p5s",
+  "source_url": "https://huggingface.co/datasets/MendelBeans/lerobot_dataset_so101_multitask_8_trim1p5s",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Use MendelBeans/lerobot_dataset_so101_multitask_8_trim1p5s as the LeRobot dataset ID. Both camera views must match the training setup.",
+  "collection_failed": false
+ },
+ {
+  "n": 9709,
+  "title": "Hugging Face datasets MendelBeans-lerobot_dataset_so101_multitask_8_trim1p5s_wrist_robot",
+  "source_url": "https://huggingface.co/datasets/MendelBeans/lerobot_dataset_so101_multitask_8_trim1p5s_wrist_robot",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de MendelBeans (so101, multitask)",
+  "collection_failed": false
+ },
+ {
+  "n": 9710,
+  "title": "Hugging Face datasets MendelBeans-lerobot_dataset_so101_multitask_8_wrist_robot",
+  "source_url": "https://huggingface.co/datasets/MendelBeans/lerobot_dataset_so101_multitask_8_wrist_robot",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de MendelBeans (so101, multitask)",
+  "collection_failed": false
+ },
+ {
+  "n": 9711,
+  "title": "Hugging Face datasets Priyank2013-stereo-lerobot-work",
+  "source_url": "https://huggingface.co/datasets/Priyank2013/stereo-lerobot-work",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "This release contains 30 episodes, 8.55 hours, 923,472 stereo frame pairs across 10 categories of…",
+  "collection_failed": false
+ },
+ {
+  "n": 9712,
+  "title": "Hugging Face datasets RebelDot-so101-vcarb-car-synthetic-v1-lerobot-v3",
+  "source_url": "https://huggingface.co/datasets/RebelDot/so101-vcarb-car-synthetic-v1-lerobot-v3",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Each source dataset was converted from v2.1 with LeRobot's convert_dataset_v21_to_v30 and then merged with aggregate_datasets.",
+  "collection_failed": false
+ },
+ {
+  "n": 9713,
+  "title": "Hugging Face datasets Zoellent-AI-Zoellent-PhysAct-Tabletop-Manipulation-LeRobot-v3-Public",
+  "source_url": "https://huggingface.co/datasets/Zoellent-AI/Zoellent-PhysAct-Tabletop-Manipulation-LeRobot-v3-Public",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "software-architecture",
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "26 Parquet files: 14 independent LeRobot v2.x episode tables and 12 native stream tables. One…",
+  "collection_failed": false
+ },
+ {
+  "n": 9714,
+  "title": "Hugging Face datasets agentdatafeed-maritime-service-stations",
+  "source_url": "https://huggingface.co/datasets/agentdatafeed/maritime-service-stations",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Source: Maritime and Coastguard Agency via GOV.UK.",
+  "collection_failed": false
+ },
+ {
+  "n": 9715,
+  "title": "Hugging Face datasets anatolicvs-drone-stereo-flights-160",
+  "source_url": "https://huggingface.co/datasets/anatolicvs/drone-stereo-flights-160",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "160 flights of a Skydio X2 quadrotor in procedural MuJoCo scenes, seen by a forward…",
+  "collection_failed": false
+ },
+ {
+  "n": 9716,
+  "title": "Hugging Face datasets anatolicvs-stereo-vo-drone-room-trajectories",
+  "source_url": "https://huggingface.co/datasets/anatolicvs/stereo-vo-drone-room-trajectories",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "digital-twin",
+   "software-architecture",
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "The camera paths that three stereo visual-odometry trackers estimated on the simulated drone flights and…",
+  "collection_failed": false
+ },
+ {
+  "n": 9717,
+  "title": "Hugging Face datasets berkimren-brazil-nut-burr-uav-yolo",
+  "source_url": "https://huggingface.co/datasets/berkimren/brazil-nut-burr-uav-yolo",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.3390/agronomy16030341",
+   "10.5281/zenodo.18393380"
+  ],
+  "arxiv": [],
+  "dates": [],
+  "description": "BrazilNut_EVREN_YOLO.zip: one zip archive. Unzip it and point your trainer at the included data.yaml (YOLO).",
+  "collection_failed": false
+ },
+ {
+  "n": 9718,
+  "title": "Hugging Face datasets berkimren-cijevi-underwater-gas-plume-yolo",
+  "source_url": "https://huggingface.co/datasets/berkimren/cijevi-underwater-gas-plume-yolo",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.5281/zenodo.25297680"
+  ],
+  "arxiv": [],
+  "dates": [],
+  "description": "Cijevi_EVREN_YOLO.zip: one zip archive. Unzip it and point your trainer at the included data.yaml.",
+  "collection_failed": false
+ },
+ {
+  "n": 9719,
+  "title": "Hugging Face datasets berkimren-goat-icaerus-uav-yolo",
+  "source_url": "https://huggingface.co/datasets/berkimren/goat-icaerus-uav-yolo",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.5281/zenodo.14929694"
+  ],
+  "arxiv": [],
+  "dates": [],
+  "description": "Goat_ICAERUS_EVREN_YOLO.zip: one zip archive. Unzip it and point your trainer at the included data.yaml (YOLO).",
+  "collection_failed": false
+ },
+ {
+  "n": 9720,
+  "title": "Hugging Face datasets berkimren-lentil-weeds-drone-4class-yolo",
+  "source_url": "https://huggingface.co/datasets/berkimren/lentil-weeds-drone-4class-yolo",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.5281/zenodo.23082720"
+  ],
+  "arxiv": [],
+  "dates": [],
+  "description": "RagweedDrone4_EVREN_YOLO.zip: one zip archive. Unzip it and point your trainer at the included data.yaml.",
+  "collection_failed": false
+ },
+ {
+  "n": 9721,
+  "title": "Hugging Face datasets berkimren-maizemask-uav-maize-weed-yoloseg",
+  "source_url": "https://huggingface.co/datasets/berkimren/maizemask-uav-maize-weed-yoloseg",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.5281/zenodo.23683960"
+  ],
+  "arxiv": [],
+  "dates": [],
+  "description": "MaizeMask_EVREN_YOLOSEG.zip: one zip archive. Unzip it and point your trainer at the included data.yaml.",
+  "collection_failed": false
+ },
+ {
+  "n": 9722,
+  "title": "Hugging Face datasets berkimren-thermal-pv-panels-uav-yolo",
+  "source_url": "https://huggingface.co/datasets/berkimren/thermal-pv-panels-uav-yolo",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.5281/zenodo.16420123"
+  ],
+  "arxiv": [],
+  "dates": [],
+  "description": "ThermalPV_EVREN_YOLO.zip: one zip archive. Unzip it and point your trainer at the included data.yaml.",
+  "collection_failed": false
+ },
+ {
+  "n": 9723,
+  "title": "Hugging Face datasets berkimren-uavvaste-coco",
+  "source_url": "https://huggingface.co/datasets/berkimren/uavvaste-coco",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.3390/rs13050965"
+  ],
+  "arxiv": [],
+  "dates": [],
+  "description": "EXIF orientation baked into pixels; COCO JSON annotations. On EVREN a 540/116/116 split was used.",
+  "collection_failed": false
+ },
+ {
+  "n": 9724,
+  "title": "Hugging Face datasets caoyezheng-lerobot_train_data",
+  "source_url": "https://huggingface.co/datasets/caoyezheng/lerobot_train_data",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de caoyezheng",
+  "collection_failed": false
+ },
+ {
+  "n": 9725,
+  "title": "Hugging Face datasets doroshilya-flying-drone",
+  "source_url": "https://huggingface.co/datasets/doroshilya/flying-drone",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de doroshilya",
+  "collection_failed": false
+ },
+ {
+  "n": 9726,
+  "title": "Hugging Face datasets duy95-uav_network",
+  "source_url": "https://huggingface.co/datasets/duy95/uav_network",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de duy95",
+  "collection_failed": false
+ },
+ {
+  "n": 9727,
+  "title": "Hugging Face datasets duy95-uav_v425_baselines",
+  "source_url": "https://huggingface.co/datasets/duy95/uav_v425_baselines",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de duy95",
+  "collection_failed": false
+ },
+ {
+  "n": 9728,
+  "title": "Hugging Face datasets dzungapr6th99-g1-card-pickup-isaacsim",
+  "source_url": "https://huggingface.co/datasets/dzungapr6th99/g1-card-pickup-isaacsim",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "The four independent LeRobot v3 training datasets are stored in subdirectories.",
+  "collection_failed": false
+ },
+ {
+  "n": 9729,
+  "title": "Hugging Face datasets eegyn-lerobot_glen_dataset_b",
+  "source_url": "https://huggingface.co/datasets/eegyn/lerobot_glen_dataset_b",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de eegyn",
+  "collection_failed": false
+ },
+ {
+  "n": 9730,
+  "title": "Hugging Face datasets eegyn-lerobot_glen_dataset_c",
+  "source_url": "https://huggingface.co/datasets/eegyn/lerobot_glen_dataset_c",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de eegyn",
+  "collection_failed": false
+ },
+ {
+  "n": 9731,
+  "title": "Hugging Face datasets ehalicki-lerobot-encoding-error-examples",
+  "source_url": "https://huggingface.co/datasets/ehalicki/lerobot-encoding-error-examples",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de ehalicki",
+  "collection_failed": false
+ },
+ {
+  "n": 9732,
+  "title": "Hugging Face datasets ethanCSL-openarm_pringles_lerobot_real_10_v01_to_sim_3cam",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/openarm_pringles_lerobot_real_10_v01_to_sim_3cam",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Synthetic-only dataset: 87 episodes, 21,620 frames, 3 cameras (body_cam, wrist_cam, right_wrist_cam), LeRobot v3.0.",
+  "collection_failed": false
+ },
+ {
+  "n": 9733,
+  "title": "Hugging Face datasets ethanCSL-openarm_rotate_cap_lerobot_real_v00",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/openarm_rotate_cap_lerobot_real_v00",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de ethanCSL",
+  "collection_failed": false
+ },
+ {
+  "n": 9734,
+  "title": "Hugging Face datasets ethanCSL-robotwin_adjust_bottle_lerobot_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_adjust_bottle_lerobot_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_adjust_bottle_lerobot_source_10_p04 vs ethanCSL/robotwin_adjust_bottle_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9735,
+  "title": "Hugging Face datasets ethanCSL-robotwin_adjust_bottle_lerobot_source_10_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_adjust_bottle_lerobot_source_10_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_adjust_bottle_lerobot_source_10_p04 vs ethanCSL/robotwin_adjust_bottle_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9736,
+  "title": "Hugging Face datasets ethanCSL-robotwin_adjust_bottle_lerobot_source_and_robotwin_rand_100",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_adjust_bottle_lerobot_source_and_robotwin_rand_100",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "LeRobot v3.0, 110 episodes / 15745 frames at 30 fps, robot aloha-agilex; same schema as…",
+  "collection_failed": false
+ },
+ {
+  "n": 9737,
+  "title": "Hugging Face datasets ethanCSL-robotwin_adjust_bottle_lerobot_source_and_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_adjust_bottle_lerobot_source_and_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_adjust_bottle_lerobot_source_10_p04 vs ethanCSL/robotwin_adjust_bottle_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9738,
+  "title": "Hugging Face datasets ethanCSL-robotwin_beat_block_hammer_lerobot_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_beat_block_hammer_lerobot_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_beat_block_hammer_lerobot_source_10_p04 vs ethanCSL/robotwin_beat_block_hammer_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9739,
+  "title": "Hugging Face datasets ethanCSL-robotwin_beat_block_hammer_lerobot_source_10_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_beat_block_hammer_lerobot_source_10_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_beat_block_hammer_lerobot_source_10_p04 vs ethanCSL/robotwin_beat_block_hammer_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9740,
+  "title": "Hugging Face datasets ethanCSL-robotwin_beat_block_hammer_lerobot_source_and_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_beat_block_hammer_lerobot_source_and_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_beat_block_hammer_lerobot_source_10_p04 vs ethanCSL/robotwin_beat_block_hammer_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9741,
+  "title": "Hugging Face datasets ethanCSL-robotwin_dump_bin_bigbin_lerobot_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_dump_bin_bigbin_lerobot_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_dump_bin_bigbin_lerobot_source_10_p04 vs ethanCSL/robotwin_dump_bin_bigbin_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9742,
+  "title": "Hugging Face datasets ethanCSL-robotwin_dump_bin_bigbin_lerobot_source_10_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_dump_bin_bigbin_lerobot_source_10_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_dump_bin_bigbin_lerobot_source_10_p04 vs ethanCSL/robotwin_dump_bin_bigbin_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9743,
+  "title": "Hugging Face datasets ethanCSL-robotwin_dump_bin_bigbin_lerobot_source_and_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_dump_bin_bigbin_lerobot_source_and_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_dump_bin_bigbin_lerobot_source_10_p04 vs ethanCSL/robotwin_dump_bin_bigbin_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9744,
+  "title": "Hugging Face datasets ethanCSL-robotwin_handover_block_lerobot_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_handover_block_lerobot_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_handover_block_lerobot_source_10_p04 vs ethanCSL/robotwin_handover_block_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9745,
+  "title": "Hugging Face datasets ethanCSL-robotwin_handover_block_lerobot_source_10_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_handover_block_lerobot_source_10_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_handover_block_lerobot_source_10_p04 vs ethanCSL/robotwin_handover_block_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9746,
+  "title": "Hugging Face datasets ethanCSL-robotwin_handover_block_lerobot_source_and_robotwin_clean_100",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_handover_block_lerobot_source_and_robotwin_clean_100",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de ethanCSL (robotwin, handover_block, lerobot)",
+  "collection_failed": false
+ },
+ {
+  "n": 9747,
+  "title": "Hugging Face datasets ethanCSL-robotwin_handover_block_lerobot_source_and_robotwin_rand_100",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_handover_block_lerobot_source_and_robotwin_rand_100",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "LeRobot v3.0, 110 episodes / 31301 frames at 30 fps, robot aloha-agilex; same schema as…",
+  "collection_failed": false
+ },
+ {
+  "n": 9748,
+  "title": "Hugging Face datasets ethanCSL-robotwin_handover_block_lerobot_source_and_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_handover_block_lerobot_source_and_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_handover_block_lerobot_source_10_p04 vs ethanCSL/robotwin_handover_block_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9749,
+  "title": "Hugging Face datasets ethanCSL-robotwin_lift_pot_lerobot_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_lift_pot_lerobot_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_lift_pot_lerobot_source_10_p04 vs ethanCSL/robotwin_lift_pot_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9750,
+  "title": "Hugging Face datasets ethanCSL-robotwin_lift_pot_lerobot_source_10_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_lift_pot_lerobot_source_10_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_lift_pot_lerobot_source_10_p04 vs ethanCSL/robotwin_lift_pot_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9751,
+  "title": "Hugging Face datasets ethanCSL-robotwin_lift_pot_lerobot_source_and_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_lift_pot_lerobot_source_and_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_lift_pot_lerobot_source_10_p04 vs ethanCSL/robotwin_lift_pot_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9752,
+  "title": "Hugging Face datasets ethanCSL-robotwin_open_laptop_lerobot_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_open_laptop_lerobot_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_open_laptop_lerobot_source_10_p04 vs ethanCSL/robotwin_open_laptop_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9753,
+  "title": "Hugging Face datasets ethanCSL-robotwin_open_laptop_lerobot_source_10_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_open_laptop_lerobot_source_10_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_open_laptop_lerobot_source_10_p04 vs ethanCSL/robotwin_open_laptop_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9754,
+  "title": "Hugging Face datasets ethanCSL-robotwin_open_laptop_lerobot_source_and_robotwin_rand_100",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_open_laptop_lerobot_source_and_robotwin_rand_100",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "LeRobot v3.0, 110 episodes / 24831 frames at 30 fps, robot aloha-agilex; same schema as…",
+  "collection_failed": false
+ },
+ {
+  "n": 9755,
+  "title": "Hugging Face datasets ethanCSL-robotwin_open_laptop_lerobot_source_and_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_open_laptop_lerobot_source_and_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_open_laptop_lerobot_source_10_p04 vs ethanCSL/robotwin_open_laptop_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9756,
+  "title": "Hugging Face datasets ethanCSL-robotwin_pick_dual_bottles_lerobot_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_pick_dual_bottles_lerobot_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_pick_dual_bottles_lerobot_source_10_p04 vs ethanCSL/robotwin_pick_dual_bottles_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9757,
+  "title": "Hugging Face datasets ethanCSL-robotwin_pick_dual_bottles_lerobot_source_10_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_pick_dual_bottles_lerobot_source_10_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_pick_dual_bottles_lerobot_source_10_p04 vs ethanCSL/robotwin_pick_dual_bottles_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9758,
+  "title": "Hugging Face datasets ethanCSL-robotwin_pick_dual_bottles_lerobot_source_and_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_pick_dual_bottles_lerobot_source_and_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_pick_dual_bottles_lerobot_source_10_p04 vs ethanCSL/robotwin_pick_dual_bottles_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9759,
+  "title": "Hugging Face datasets ethanCSL-robotwin_place_empty_cup_lerobot_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_place_empty_cup_lerobot_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_place_empty_cup_lerobot_source_10_p04 vs ethanCSL/robotwin_place_empty_cup_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9760,
+  "title": "Hugging Face datasets ethanCSL-robotwin_place_empty_cup_lerobot_source_10_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_place_empty_cup_lerobot_source_10_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_place_empty_cup_lerobot_source_10_p04 vs ethanCSL/robotwin_place_empty_cup_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9761,
+  "title": "Hugging Face datasets ethanCSL-robotwin_place_empty_cup_lerobot_source_and_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_place_empty_cup_lerobot_source_and_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_place_empty_cup_lerobot_source_10_p04 vs ethanCSL/robotwin_place_empty_cup_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9762,
+  "title": "Hugging Face datasets ethanCSL-robotwin_press_stapler_lerobot_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_press_stapler_lerobot_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_press_stapler_lerobot_source_10_p04 vs ethanCSL/robotwin_press_stapler_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9763,
+  "title": "Hugging Face datasets ethanCSL-robotwin_press_stapler_lerobot_source_10_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_press_stapler_lerobot_source_10_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_press_stapler_lerobot_source_10_p04 vs ethanCSL/robotwin_press_stapler_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9764,
+  "title": "Hugging Face datasets ethanCSL-robotwin_press_stapler_lerobot_source_and_sim_aug_100_p04",
+  "source_url": "https://huggingface.co/datasets/ethanCSL/robotwin_press_stapler_lerobot_source_and_sim_aug_100_p04",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Part of the P0-4 matched policy study: train on ethanCSL/robotwin_press_stapler_lerobot_source_10_p04 vs ethanCSL/robotwin_press_stapler_lerobot_source_and_sim_aug_100_p04.",
+  "collection_failed": false
+ },
+ {
+  "n": 9765,
+  "title": "Hugging Face datasets gavinkuo123456-Lerobot_SO101_red_black",
+  "source_url": "https://huggingface.co/datasets/gavinkuo123456/Lerobot_SO101_red_black",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de gavinkuo123456",
+  "collection_failed": false
+ },
+ {
+  "n": 9766,
+  "title": "Hugging Face datasets hanminhyeong-so100-rosbag2-mcap-lerobot-v3-reference",
+  "source_url": "https://huggingface.co/datasets/hanminhyeong/so100-rosbag2-mcap-lerobot-v3-reference",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "digital-twin",
+   "software-architecture",
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "The gap is known: there is no public reference for rosbag2/MCAP -> LeRobotDataset v3, and…",
+  "collection_failed": false
+ },
+ {
+  "n": 9767,
+  "title": "Hugging Face datasets hklt502-uav",
+  "source_url": "https://huggingface.co/datasets/hklt502/uav",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de hklt502",
+  "collection_failed": false
+ },
+ {
+  "n": 9768,
+  "title": "Hugging Face datasets huggingrice-so101-isaacsim-pick-and-place",
+  "source_url": "https://huggingface.co/datasets/huggingrice/so101-isaacsim-pick-and-place",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de huggingrice",
+  "collection_failed": false
+ },
+ {
+  "n": 9769,
+  "title": "Hugging Face datasets leofr14nco-leo_so_101_lerobot_20261215_074227",
+  "source_url": "https://huggingface.co/datasets/leofr14nco/leo_so_101_lerobot_20261215_074227",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de leofr14nco (lerobot)",
+  "collection_failed": false
+ },
+ {
+  "n": 9770,
+  "title": "Hugging Face datasets lerobot-projects-nest_cups",
+  "source_url": "https://huggingface.co/datasets/lerobot-projects/nest_cups",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de lerobot-projects",
+  "collection_failed": false
+ },
+ {
+  "n": 9771,
+  "title": "Hugging Face datasets lerobot-projects-nest_cups_20261217_001109",
+  "source_url": "https://huggingface.co/datasets/lerobot-projects/nest_cups_20261217_001109",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de lerobot-projects",
+  "collection_failed": false
+ },
+ {
+  "n": 9772,
+  "title": "Hugging Face datasets little-tiger-lerobot_fmbsim_part02_combi",
+  "source_url": "https://huggingface.co/datasets/little-tiger/lerobot_fmbsim_part02_combi",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de little-tiger (lerobot)",
+  "collection_failed": false
+ },
+ {
+  "n": 9773,
+  "title": "Hugging Face datasets lyl472324464-2026-12-08-real-robot-unscrew-reviewed-1757-ckpt19000-lerobot-without-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/2026-12-08-real-robot-unscrew-reviewed-1757-ckpt19000-lerobot-without-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-16T15:19:45.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9774,
+  "title": "Hugging Face datasets lyl472324464-2026-12-09-real-robot-unscrew-reviewed-1502-ckpt15000-lerobot-without-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/2026-12-09-real-robot-unscrew-reviewed-1502-ckpt15000-lerobot-without-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-16T14:53:59.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9775,
+  "title": "Hugging Face datasets lyl472324464-2026-12-09-real-robot-unscrew-reviewed-1511-ckpt15000-lerobot-without-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/2026-12-09-real-robot-unscrew-reviewed-1511-ckpt15000-lerobot-without-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-16T14:58:32.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9776,
+  "title": "Hugging Face datasets lyl472324464-2026-12-09-real-robot-unscrew-reviewed-1527-ckpt15000-lerobot-without-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/2026-12-09-real-robot-unscrew-reviewed-1527-ckpt15000-lerobot-without-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-16T15:15:55.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9777,
+  "title": "Hugging Face datasets lyl472324464-2026-12-09-real-robot-unscrew-reviewed-1554-ckpt15000-lerobot-without-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/2026-12-09-real-robot-unscrew-reviewed-1554-ckpt15000-lerobot-without-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-16T15:20:07.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9778,
+  "title": "Hugging Face datasets lyl472324464-2026-12-09-real-robot-unscrew-reviewed-1619-ckpt15000-lerobot-without-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/2026-12-09-real-robot-unscrew-reviewed-1619-ckpt15000-lerobot-without-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-16T15:34:58.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9779,
+  "title": "Hugging Face datasets lyl472324464-2026-12-16-real-robot-unscrew-reviewed-1106-ckpt11000-lerobot-without-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/2026-12-16-real-robot-unscrew-reviewed-1106-ckpt11000-lerobot-without-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-16T16:22:47.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9780,
+  "title": "Hugging Face datasets lyl472324464-2026-12-16-real-robot-unscrew-reviewed-1327-ckpt11000-lerobot-without-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/2026-12-16-real-robot-unscrew-reviewed-1327-ckpt11000-lerobot-without-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-16T15:19:07.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9781,
+  "title": "Hugging Face datasets lyl472324464-rinse__jia-long__insert-2026-12-15__2026-12-15_insert-01__lerobot__with-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/rinse__jia-long__insert-2026-12-15__2026-12-15_insert-01__lerobot__with-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-16T01:42:03.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9782,
+  "title": "Hugging Face datasets lyl472324464-rinse__jia-long__insert-2026-12-15__2026-12-15_insert-02__lerobot__with-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/rinse__jia-long__insert-2026-12-15__2026-12-15_insert-02__lerobot__with-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-16T01:41:09.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9783,
+  "title": "Hugging Face datasets lyl472324464-rinse__jia-long__insert-2026-12-17__2026-12-17_insert-01__lerobot__with-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/rinse__jia-long__insert-2026-12-17__2026-12-17_insert-01__lerobot__with-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-18T02:26:03.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9784,
+  "title": "Hugging Face datasets lyl472324464-rinse__jia-long__insert-2026-12-17__2026-12-17_insert-02__lerobot__with-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/rinse__jia-long__insert-2026-12-17__2026-12-17_insert-02__lerobot__with-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-18T02:26:20.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9785,
+  "title": "Hugging Face datasets lyl472324464-rinse__jia-long__insert-2026-12-17__2026-12-17_insert-03__lerobot__with-rinse",
+  "source_url": "https://huggingface.co/datasets/lyl472324464/rinse__jia-long__insert-2026-12-17__2026-12-17_insert-03__lerobot__with-rinse",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Created: 2026-12-18T02:20:42.000Z",
+  "collection_failed": false
+ },
+ {
+  "n": 9786,
+  "title": "Hugging Face datasets nhmacwan-lerobot_fanpose_main_part_4_50ep_finetune_dagger_r1",
+  "source_url": "https://huggingface.co/datasets/nhmacwan/lerobot_fanpose_main_part_4_50ep_finetune_dagger_r1",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de nhmacwan",
+  "collection_failed": false
+ },
+ {
+  "n": 9787,
+  "title": "Hugging Face datasets open-data-benchmarks-global-maritime-transshipment-events",
+  "source_url": "https://huggingface.co/datasets/open-data-benchmarks/global-maritime-transshipment-events",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de open-data-benchmarks (tabular-classification, parquet, duckdb)",
+  "collection_failed": false
+ },
+ {
+  "n": 9788,
+  "title": "Hugging Face datasets otto-95-isaaclab-pap",
+  "source_url": "https://huggingface.co/datasets/otto-95/isaaclab-pap",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de otto-95",
+  "collection_failed": false
+ },
+ {
+  "n": 9789,
+  "title": "Hugging Face datasets otto-95-isaaclab-pap-4d",
+  "source_url": "https://huggingface.co/datasets/otto-95/isaaclab-pap-4d",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de otto-95",
+  "collection_failed": false
+ },
+ {
+  "n": 9790,
+  "title": "Hugging Face datasets otto-95-isaaclab-pap-4d-action",
+  "source_url": "https://huggingface.co/datasets/otto-95/isaaclab-pap-4d-action",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de otto-95",
+  "collection_failed": false
+ },
+ {
+  "n": 9791,
+  "title": "Hugging Face datasets qianshanmuxue-pyj-lerobot",
+  "source_url": "https://huggingface.co/datasets/qianshanmuxue/pyj-lerobot",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de qianshanmuxue",
+  "collection_failed": false
+ },
+ {
+  "n": 9792,
+  "title": "Hugging Face datasets roaddata-ai-continuous-driving-lerobot",
+  "source_url": "https://huggingface.co/datasets/roaddata-ai/continuous-driving-lerobot",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de roaddata-ai",
+  "collection_failed": false
+ },
+ {
+  "n": 9793,
+  "title": "Hugging Face datasets shenchao-ai-lerobot_shenchao_dataset_1221",
+  "source_url": "https://huggingface.co/datasets/shenchao-ai/lerobot_shenchao_dataset_1221",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de shenchao-ai",
+  "collection_failed": false
+ },
+ {
+  "n": 9794,
+  "title": "Hugging Face datasets wangshu7-lerobot_zihao_dataset_a",
+  "source_url": "https://huggingface.co/datasets/wangshu7/lerobot_zihao_dataset_a",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Jeu de données Hugging Face de wangshu7",
+  "collection_failed": false
+ },
+ {
+  "n": 9795,
+  "title": "Hugging Face datasets zbr-unitree-g1-edu-lerobot-hdf5-teleop-schema-2026",
+  "source_url": "https://huggingface.co/datasets/zbr/unitree-g1-edu-lerobot-hdf5-teleop-schema-2026",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "software-architecture",
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Reference schema, camera-to-joint timestamp skew budgets (<= 4-8 ms at 50 Hz), and JiFuBao /api/v1/robot-models…",
+  "collection_failed": false
+ },
+ {
+  "n": 9796,
+  "title": "Hugging Face models Aniel99-drone-vlm-vp2-490m-L-fp16",
+  "source_url": "https://huggingface.co/Aniel99/drone-vlm-vp2-490m-L-fp16",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Weights: FP16 (cast from the BF16 training checkpoint; no tensor exceeds the FP16 range).",
+  "collection_failed": false
+ },
+ {
+  "n": 9797,
+  "title": "Hugging Face models SamShumChun-lerobot_grab_pose_smolvla",
+  "source_url": "https://huggingface.co/SamShumChun/lerobot_grab_pose_smolvla",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Task(s): \"Grab the drink and put it on the shelf\"",
+  "collection_failed": false
+ },
+ {
+  "n": 9798,
+  "title": "Hugging Face models TreyPrograms-Cyn-Murder-Drone-MiniCPM5-1B-GGUF",
+  "source_url": "https://huggingface.co/TreyPrograms/Cyn-Murder-Drone-MiniCPM5-1B-GGUF",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Cyn is a former maid drone from Elliott Manor and the Absolute Solver's favorite host…",
+  "collection_failed": false
+ },
+ {
+  "n": 9799,
+  "title": "Hugging Face models TreyPrograms-Doll-Murder-Drone-MiniCPM5-1B-GGUF",
+  "source_url": "https://huggingface.co/TreyPrograms/Doll-Murder-Drone-MiniCPM5-1B-GGUF",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Modèle Hugging Face de TreyPrograms (gguf, fan-model, murder-drones)",
+  "collection_failed": false
+ },
+ {
+  "n": 9800,
+  "title": "Hugging Face models TreyPrograms-J-Murder-Drone-MiniCPM5-1B-GGUF",
+  "source_url": "https://huggingface.co/TreyPrograms/J-Murder-Drone-MiniCPM5-1B-GGUF",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Serial Designation J is a disassembly drone and squad leader: corporate to the core, pen-obsessed…",
+  "collection_failed": false
+ },
+ {
+  "n": 9801,
+  "title": "Hugging Face models TreyPrograms-Khan-Murder-Drone-MiniCPM5-1B-GGUF",
+  "source_url": "https://huggingface.co/TreyPrograms/Khan-Murder-Drone-MiniCPM5-1B-GGUF",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Khan Doorman is Uzi's dad and founder of the Worker Defense Force: door-obsessed, awkward, proud…",
+  "collection_failed": false
+ },
+ {
+  "n": 9802,
+  "title": "Hugging Face models TreyPrograms-Lizzy-Murder-Drone-MiniCPM5-1B-GGUF",
+  "source_url": "https://huggingface.co/TreyPrograms/Lizzy-Murder-Drone-MiniCPM5-1B-GGUF",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Lizzy is Copper-9's pink popular mean-girl worker drone: big pink bow,",
+  "collection_failed": false
+ },
+ {
+  "n": 9803,
+  "title": "Hugging Face models TreyPrograms-N-Murder-Drone-MiniCPM5-1B-GGUF",
+  "source_url": "https://huggingface.co/TreyPrograms/N-Murder-Drone-MiniCPM5-1B-GGUF",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Modèle Hugging Face de TreyPrograms (gguf, fan-model, murder-drones)",
+  "collection_failed": false
+ },
+ {
+  "n": 9804,
+  "title": "Hugging Face models TreyPrograms-Thad-Murder-Drone-MiniCPM5-1B-GGUF",
+  "source_url": "https://huggingface.co/TreyPrograms/Thad-Murder-Drone-MiniCPM5-1B-GGUF",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Thad is a worker drone, Uzi's friend and classmate: friendly jock, chill, supportive, a bit…",
+  "collection_failed": false
+ },
+ {
+  "n": 9805,
+  "title": "Hugging Face models TreyPrograms-Uzi-Murder-Drone-MiniCPM5-1B-GGUF",
+  "source_url": "https://huggingface.co/TreyPrograms/Uzi-Murder-Drone-MiniCPM5-1B-GGUF",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Uzi Doorman is a worker drone who got tired of hiding behind doors, built a…",
+  "collection_failed": false
+ },
+ {
+  "n": 9806,
+  "title": "Hugging Face models TreyPrograms-V-Murder-Drone-MiniCPM5-1B-GGUF",
+  "source_url": "https://huggingface.co/TreyPrograms/V-Murder-Drone-MiniCPM5-1B-GGUF",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Serial Designation V is a disassembly drone: former maid, reformed murderer, bodyguard to a gremlin…",
+  "collection_failed": false
+ },
+ {
+  "n": 9807,
+  "title": "Hugging Face models X-Humanoid-PelicanVLA_Lerobot",
+  "source_url": "https://huggingface.co/X-Humanoid/PelicanVLA_Lerobot",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Modèle Hugging Face de X-Humanoid",
+  "collection_failed": false
+ },
+ {
+  "n": 9808,
+  "title": "Hugging Face models ambitionmagician-drbrentallenjensen-drone-part-107",
+  "source_url": "https://huggingface.co/ambitionmagician/drbrentallenjensen-drone-part-107",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Base model: HuggingFaceTB/SmolLM3-3B with my Drone Part 107 specialist adapter merged in, quantized GGUF Q4_K_M.",
+  "collection_failed": false
+ },
+ {
+  "n": 9809,
+  "title": "Hugging Face models anatolicvs-diffusion-pusht-lerobot07-20k",
+  "source_url": "https://huggingface.co/anatolicvs/diffusion-pusht-lerobot07-20k",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "A Diffusion Policy trained on lerobot/pusht with the recipe of LeRobot 0.7.0 for 20,000 steps…",
+  "collection_failed": false
+ },
+ {
+  "n": 9810,
+  "title": "Hugging Face models arianaz-yolo26s-uavdt-vehicle-detection",
+  "source_url": "https://huggingface.co/arianaz/yolo26s-uavdt-vehicle-detection",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "基于 YOLO26s 的 3 类车辆检测模型，在 UAVDT 无人机航拍车辆数据集上训练，适用于航拍 / 无人机视角的车辆检测，并可直接配合 BoT-SORT / ByteTrack 做多目标追踪。",
+  "collection_failed": false
+ },
+ {
+  "n": 9811,
+  "title": "Hugging Face models asim-alam-ghurni-drone-damage",
+  "source_url": "https://huggingface.co/asim-alam/ghurni-drone-damage",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "The model marks visible building damage, destroyed buildings, and blocked roads for an operator to…",
+  "collection_failed": false
+ },
+ {
+  "n": 9812,
+  "title": "Hugging Face models asim-alam-ghurni-drone-flood",
+  "source_url": "https://huggingface.co/asim-alam/ghurni-drone-flood",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Modèle Hugging Face de asim-alam (onnx, ghurni, disaster-response)",
+  "collection_failed": false
+ },
+ {
+  "n": 9813,
+  "title": "Hugging Face models berkimren-lentil-weeds-drone-yolo26s-1280-v1",
+  "source_url": "https://huggingface.co/berkimren/lentil-weeds-drone-yolo26s-1280-v1",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [
+   "10.5281/zenodo.23082720"
+  ],
+  "arxiv": [],
+  "dates": [],
+  "description": "Weed and crop detection in lentil fields from drone images (ragweed, knotweed, redshank, lentil). Ultralytics…",
+  "collection_failed": false
+ },
+ {
+  "n": 9814,
+  "title": "Hugging Face models berkimren-uavvaste-yolo26s-seg-1280-v1",
+  "source_url": "https://huggingface.co/berkimren/uavvaste-yolo26s-seg-1280-v1",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.3390/rs13050965"
+  ],
+  "arxiv": [],
+  "dates": [],
+  "description": "Trash and litter detection + instance segmentation in low-altitude drone images. Ultralytics YOLO26S-SEG baseline trained…",
+  "collection_failed": false
+ },
+ {
+  "n": 9815,
+  "title": "Hugging Face models datatiles-maritime",
+  "source_url": "https://huggingface.co/datatiles/maritime",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Mean AP50 over 19 public maritime test sets:",
+  "collection_failed": false
+ },
+ {
+  "n": 9816,
+  "title": "Hugging Face models ethanCSL-robotwin_adjust_bottle_lerobot_source_10_p04_smolvla",
+  "source_url": "https://huggingface.co/ethanCSL/robotwin_adjust_bottle_lerobot_source_10_p04_smolvla",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "New to LeRobot? These guides cover the full workflow:",
+  "collection_failed": false
+ },
+ {
+  "n": 9817,
+  "title": "Hugging Face models ethanCSL-robotwin_adjust_bottle_lerobot_source_and_sim_aug_100_p04_smolvla",
+  "source_url": "https://huggingface.co/ethanCSL/robotwin_adjust_bottle_lerobot_source_and_sim_aug_100_p04_smolvla",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "New to LeRobot? These guides cover the full workflow:",
+  "collection_failed": false
+ },
+ {
+  "n": 9818,
+  "title": "Hugging Face models ethanCSL-robotwin_handover_block_lerobot_source_10_p04_smolvla",
+  "source_url": "https://huggingface.co/ethanCSL/robotwin_handover_block_lerobot_source_10_p04_smolvla",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Modèle Hugging Face de ethanCSL",
+  "collection_failed": false
+ },
+ {
+  "n": 9819,
+  "title": "Hugging Face models ethanCSL-robotwin_handover_block_lerobot_source_10_p04_smolvla_b32",
+  "source_url": "https://huggingface.co/ethanCSL/robotwin_handover_block_lerobot_source_10_p04_smolvla_b32",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "New to LeRobot? These guides cover the full workflow:",
+  "collection_failed": false
+ },
+ {
+  "n": 9820,
+  "title": "Hugging Face models ethanCSL-robotwin_handover_block_lerobot_source_and_robotwin_clean_100_smolvla_b32",
+  "source_url": "https://huggingface.co/ethanCSL/robotwin_handover_block_lerobot_source_and_robotwin_clean_100_smolvla_b32",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "New to LeRobot? These guides cover the full workflow:",
+  "collection_failed": false
+ },
+ {
+  "n": 9821,
+  "title": "Hugging Face models ethanCSL-robotwin_handover_block_lerobot_source_and_robotwin_rand_100_smolvla_b32",
+  "source_url": "https://huggingface.co/ethanCSL/robotwin_handover_block_lerobot_source_and_robotwin_rand_100_smolvla_b32",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "New to LeRobot? These guides cover the full workflow:",
+  "collection_failed": false
+ },
+ {
+  "n": 9822,
+  "title": "Hugging Face models ethanCSL-robotwin_handover_block_lerobot_source_and_sim_aug_100_p04_smolvla",
+  "source_url": "https://huggingface.co/ethanCSL/robotwin_handover_block_lerobot_source_and_sim_aug_100_p04_smolvla",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "New to LeRobot? These guides cover the full workflow:",
+  "collection_failed": false
+ },
+ {
+  "n": 9823,
+  "title": "Hugging Face models ethanCSL-robotwin_lift_pot_lerobot_source_10_p04_smolvla",
+  "source_url": "https://huggingface.co/ethanCSL/robotwin_lift_pot_lerobot_source_10_p04_smolvla",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "New to LeRobot? These guides cover the full workflow:",
+  "collection_failed": false
+ },
+ {
+  "n": 9824,
+  "title": "Hugging Face models ethanCSL-robotwin_lift_pot_lerobot_source_and_sim_aug_100_p04_smolvla",
+  "source_url": "https://huggingface.co/ethanCSL/robotwin_lift_pot_lerobot_source_and_sim_aug_100_p04_smolvla",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "New to LeRobot? These guides cover the full workflow:",
+  "collection_failed": false
+ },
+ {
+  "n": 9825,
+  "title": "Hugging Face models ethanCSL-robotwin_open_laptop_lerobot_source_10_p04_smolvla",
+  "source_url": "https://huggingface.co/ethanCSL/robotwin_open_laptop_lerobot_source_10_p04_smolvla",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "New to LeRobot? These guides cover the full workflow:",
+  "collection_failed": false
+ },
+ {
+  "n": 9826,
+  "title": "Hugging Face models ethanCSL-robotwin_open_laptop_lerobot_source_and_sim_aug_100_p04_smolvla",
+  "source_url": "https://huggingface.co/ethanCSL/robotwin_open_laptop_lerobot_source_and_sim_aug_100_p04_smolvla",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "New to LeRobot? These guides cover the full workflow:",
+  "collection_failed": false
+ },
+ {
+  "n": 9827,
+  "title": "Hugging Face models itsnotomkar-florence2-uav-urban-lora",
+  "source_url": "https://huggingface.co/itsnotomkar/florence2-uav-urban-lora",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Modèle Hugging Face de itsnotomkar",
+  "collection_failed": false
+ },
+ {
+  "n": 9828,
+  "title": "Hugging Face models itsnotomkar-florence2-uav-wilderness-lora",
+  "source_url": "https://huggingface.co/itsnotomkar/florence2-uav-wilderness-lora",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Modèle Hugging Face de itsnotomkar",
+  "collection_failed": false
+ },
+ {
+  "n": 9829,
+  "title": "Hugging Face models lerobot-projects-act_nest_cups",
+  "source_url": "https://huggingface.co/lerobot-projects/act_nest_cups",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "One episode = one move: take the cup closest to the robot and put it…",
+  "collection_failed": false
+ },
+ {
+  "n": 9830,
+  "title": "Hugging Face models lerobot-ora",
+  "source_url": "https://huggingface.co/lerobot/ora",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "If you use this policy, please cite the method linked in the description above, along…",
+  "collection_failed": false
+ },
+ {
+  "n": 9831,
+  "title": "Hugging Face models mradermacher-maritime-tag-prediction-Llama-3.2-1B-Instruct-v4-GGUF",
+  "source_url": "https://huggingface.co/mradermacher/maritime-tag-prediction-Llama-3.2-1B-Instruct-v4-GGUF",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "If you are unsure how to use GGUF files, refer to one of [TheBloke's",
+  "collection_failed": false
+ },
+ {
+  "n": 9832,
+  "title": "Hugging Face models ovbrav-thermal-drone-tracker",
+  "source_url": "https://huggingface.co/ovbrav/thermal-drone-tracker",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Base RF-DETR code and COCO weights: Apache-2.0. Tracker code in the GitHub repo: MIT.",
+  "collection_failed": false
+ },
+ {
+  "n": 9833,
+  "title": "Hugging Face models paulpacaud-RoboProgress-Qwen3VL-4B-lerobot",
+  "source_url": "https://huggingface.co/paulpacaud/RoboProgress-Qwen3VL-4B-lerobot",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Modèle Hugging Face de paulpacaud (lerobot, reward-model, roboprogress)",
+  "collection_failed": false
+ },
+ {
+  "n": 9834,
+  "title": "Hugging Face models prehj-rlinf-pi05-libero130-lerobot",
+  "source_url": "https://huggingface.co/prehj/rlinf-pi05-libero130-lerobot",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Modèle Hugging Face de prehj",
+  "collection_failed": false
+ },
+ {
+  "n": 9835,
+  "title": "Hugging Face models tarruck-underwater-vision-ai",
+  "source_url": "https://huggingface.co/tarruck/underwater-vision-ai",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "suspicious",
+  "scope": "direct",
+  "themes": [
+   "digital-twin",
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Multiple underwater environments (coral reefs, open ocean, shipwrecks)",
+  "collection_failed": false
+ },
+ {
+  "n": 9836,
+  "title": "Hugging Face models yunaHwang-lerobot1020-chain-state-12852924",
+  "source_url": "https://huggingface.co/yunaHwang/lerobot1020-chain-state-12852924",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Modèle Hugging Face de yunaHwang",
+  "collection_failed": false
+ },
+ {
+  "n": 9837,
+  "title": "Hugging Face models yunaHwang-lerobot1020-fm-cls-czfranka-h12n8-rs224nc-coloraug-L10-12852924",
+  "source_url": "https://huggingface.co/yunaHwang/lerobot1020-fm-cls-czfranka-h12n8-rs224nc-coloraug-L10-12852924",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Modèle Hugging Face de yunaHwang",
+  "collection_failed": false
+ },
+ {
+  "n": 9838,
+  "title": "Hugging Face spaces 9264gaurav-multi-agent-research-assistant",
+  "source_url": "https://huggingface.co/spaces/9264gaurav/multi-agent-research-assistant",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "transfer-candidate",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Application Hugging Face de 9264gaurav",
+  "collection_failed": false
+ },
+ {
+  "n": 9839,
+  "title": "Hugging Face spaces Cajiib-cn7050-it-support-multi-agent",
+  "source_url": "https://huggingface.co/spaces/Cajiib/cn7050-it-support-multi-agent",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "transfer-candidate",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Evidence: artifact documentation only; performance and paper support Non vérifié.",
+  "collection_failed": false
+ },
+ {
+  "n": 9840,
+  "title": "Hugging Face spaces Explordinateur-base-et-drones",
+  "source_url": "https://huggingface.co/spaces/Explordinateur/base-et-drones",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Application Hugging Face de Explordinateur",
+  "collection_failed": false
+ },
+ {
+  "n": 9841,
+  "title": "Hugging Face spaces Hanif089-DroneGuard-AI",
+  "source_url": "https://huggingface.co/spaces/Hanif089/DroneGuard-AI",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Application Hugging Face de Hanif089",
+  "collection_failed": false
+ },
+ {
+  "n": 9842,
+  "title": "Hugging Face spaces PhatNguyen39-Multi-Agent-Fin-Debate-System",
+  "source_url": "https://huggingface.co/spaces/PhatNguyen39/Multi-Agent-Fin-Debate-System",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "transfer-candidate",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Before any agent runs, [forecast.py](forecast.py) builds the next-quarter",
+  "collection_failed": false
+ },
+ {
+  "n": 9843,
+  "title": "Hugging Face spaces RoboticsWithFra-so101-lerobot-act-guide",
+  "source_url": "https://huggingface.co/spaces/RoboticsWithFra/so101-lerobot-act-guide",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Companion guide of the *Robotics with Fra* video. Open the App tab, or read [guide.md](guide.md).",
+  "collection_failed": false
+ },
+ {
+  "n": 9844,
+  "title": "Hugging Face spaces Thamerhh-maritime-portal",
+  "source_url": "https://huggingface.co/spaces/Thamerhh/maritime-portal",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Application Hugging Face de Thamerhh",
+  "collection_failed": false
+ },
+ {
+  "n": 9845,
+  "title": "Hugging Face spaces aneesh1810-drone-xai-edge",
+  "source_url": "https://huggingface.co/spaces/aneesh1810/drone-xai-edge",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Benchmark, edge compute, quantization, ROS compatibility: Non vérifié; assess from card and primary evidence.",
+  "collection_failed": false
+ },
+ {
+  "n": 9846,
+  "title": "Hugging Face spaces dronefreak-uavid-aerial-segmentation",
+  "source_url": "https://huggingface.co/spaces/dronefreak/uavid-aerial-segmentation",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Example images are real UAVid validation and test frames from",
+  "collection_failed": false
+ },
+ {
+  "n": 9847,
+  "title": "Hugging Face spaces dronefreak-visdrone-aerial-detection",
+  "source_url": "https://huggingface.co/spaces/dronefreak/visdrone-aerial-detection",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "— and every variant shares the same detection pipeline and class list, so",
+  "collection_failed": false
+ },
+ {
+  "n": 9848,
+  "title": "Hugging Face spaces imstevenpmwork-LeRobot_Partner_Release_Guide",
+  "source_url": "https://huggingface.co/spaces/imstevenpmwork/LeRobot_Partner_Release_Guide",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "enabling",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "A field guide for companies publishing an open dataset or model on the Hugging Face…",
+  "collection_failed": false
+ },
+ {
+  "n": 9849,
+  "title": "Hugging Face spaces kishor0101-AI-Multi-Agent-Research-System",
+  "source_url": "https://huggingface.co/spaces/kishor0101/AI-Multi-Agent-Research-System",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "transfer-candidate",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Application Hugging Face de kishor0101",
+  "collection_failed": false
+ },
+ {
+  "n": 9850,
+  "title": "Hugging Face spaces mahendra3421-underwater-object-detection",
+  "source_url": "https://huggingface.co/spaces/mahendra3421/underwater-object-detection",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "│ ├── App.js # Main interactive dashboard + lightbox + detection spotlight",
+  "collection_failed": false
+ },
+ {
+  "n": 9851,
+  "title": "Hugging Face spaces moonie-mh-underwater",
+  "source_url": "https://huggingface.co/spaces/moonie-mh/underwater",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Enhance underwater photographs using HybSensFast and Restormer on ZeroGPU.",
+  "collection_failed": false
+ },
+ {
+  "n": 9852,
+  "title": "Hugging Face spaces rabitrabi-molmo3-uav-pointing",
+  "source_url": "https://huggingface.co/spaces/rabitrabi/molmo3-uav-pointing",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [
+   "10.1109/TPAMI.2021.3119563"
+  ],
+  "arxiv": [],
+  "dates": [],
+  "description": "This is a mechanism check on a toy model, not a measure of Molmo3-4B quality…",
+  "collection_failed": false
+ },
+ {
+  "n": 9853,
+  "title": "Hugging Face spaces rabitrabi-qwen4-uav-scene-qa-tr",
+  "source_url": "https://huggingface.co/spaces/rabitrabi/qwen4-uav-scene-qa-tr",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets",
+   "navigation-perception"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "On the Space, no secret is needed: visitors sign in with Hugging Face OAuth (inference-api…",
+  "collection_failed": false
+ },
+ {
+  "n": 9854,
+  "title": "Hugging Face spaces sivarammendu-my-underwater-enhancer",
+  "source_url": "https://huggingface.co/spaces/sivarammendu/my-underwater-enhancer",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Application Hugging Face de sivarammendu",
+  "collection_failed": false
+ },
+ {
+  "n": 9855,
+  "title": "Hugging Face spaces tensorust-drone-airspace-tfr",
+  "source_url": "https://huggingface.co/spaces/tensorust/drone-airspace-tfr",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Official MCP Registry: com.tensorust/drone-airspace-tfr.",
+  "collection_failed": false
+ },
+ {
+  "n": 9856,
+  "title": "Hugging Face spaces venkataGanesh18-bird-drone-ai-detector",
+  "source_url": "https://huggingface.co/spaces/venkataGanesh18/bird-drone-ai-detector",
+  "host": "huggingface.co",
+  "type": "hub-artifact",
+  "trust": "B-artifact-documentation",
+  "scope": "direct",
+  "themes": [
+   "models-datasets"
+  ],
+  "dois": [],
+  "arxiv": [],
+  "dates": [],
+  "description": "Application Hugging Face de venkataGanesh18",
   "collection_failed": false
  }
 ]
